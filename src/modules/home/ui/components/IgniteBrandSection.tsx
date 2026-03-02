@@ -1,0 +1,85 @@
+"use client";
+
+import { ArrowUpRight } from "lucide-react";
+import Link from "next/link"; // Assuming Next.js, otherwise use <a>
+
+import { caseStudies } from "@/constants/case-studies";
+
+interface ServiceCard {
+  id: string | number;
+  title: string;
+  description: string;
+  href: string;
+  image: string;
+}
+
+const services: ServiceCard[] = caseStudies.map((cs) => ({
+  id: cs.id,
+  title: cs.title,
+  description: cs.description,
+  href: `/casestudies/${cs.id}`,
+  image: cs.image,
+}));
+
+const IgniteBrandSection = () => {
+  return (
+    <section className="w-full py-24 px-4">
+      <div className="max-w-7xl mx-auto flex flex-col items-center">
+        {/* Header */}
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-4xl lg:text-[40px] font-bold font-montserrat text-gray-900 mb-2">
+            Ignite Your Brand.
+          </h2>
+          <p className="text-4xl md:text-4xl lg:text-[40px] font-bold font-montserrat">
+            <span className="bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 bg-clip-text text-transparent">
+              Inspire Your Audience
+            </span>
+            <span className="text-gray-900">.</span>
+          </p>
+        </div>
+
+        {/* Services Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
+          {services.map((service) => (
+            <Link
+              key={service.id}
+              href={service.href}
+              className="group relative p-8 rounded-xl border border-gray-100 bg-white text-gray-900 transition-all duration-500 ease-out shadow-sm hover:-translate-y-3 flex flex-col min-h-[320px] overflow-hidden hover:text-white"
+            >
+              {/* Image Background Overlay */}
+              <div
+                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10"
+                style={{
+                  backgroundImage: `url(${service.image})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                }}
+              />
+              {/* Dark Overlay on bottom only */}
+              <div className="absolute inset-x-0 bottom-0 h-2/3 bg-linear-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
+
+              {/* Arrow Button */}
+              <div className="flex justify-end mb-auto relative z-10">
+                <div className="p-3 rounded-lg bg-gradient-image transition-colors duration-300">
+                  <ArrowUpRight className="w-5 h-5 text-white" />
+                </div>
+              </div>
+
+              {/* Content */}
+              <div className="mt-8 relative z-10">
+                <h3 className="text-xl font-bold font-montserrat mb-3 leading-tight transition-colors duration-300">
+                  {service.title}
+                </h3>
+                <p className="font-inter text-sm leading-relaxed text-gray-600 transition-colors duration-300 group-hover:text-white/90">
+                  {service.description}
+                </p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default IgniteBrandSection;
