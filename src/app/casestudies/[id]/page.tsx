@@ -3,6 +3,7 @@ import { caseStudies } from "@/constants/case-studies";
 import { CheckCircle2, Cpu, Target, Trophy } from "lucide-react";
 import Link from "next/link";
 import CaseStudyHero from "@/modules/casestudies/ui/components/CaseStudyHero";
+import AboutCompanySection from "@/modules/casestudies/ui/components/AboutCompanySection";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -26,6 +27,9 @@ const CaseStudyPage = async ({ params }: PageProps) => {
     <main className="min-h-screen bg-white selection:bg-orange-100 selection:text-orange-900">
       {/* Hero Section */}
       <CaseStudyHero caseStudy={caseStudy} />
+
+      {/* About Company Section */}
+      <AboutCompanySection />
     </main>
   );
 };
