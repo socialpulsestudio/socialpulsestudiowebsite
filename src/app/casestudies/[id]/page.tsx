@@ -29,7 +29,7 @@ const CaseStudyPage = async ({ params }: PageProps) => {
       <CaseStudyHero caseStudy={caseStudy} />
 
       {/* About Company Section */}
-      <AboutCompanySection />
+      <AboutCompanySection caseStudy={caseStudy} />
     </main>
   );
 };

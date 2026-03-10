@@ -8,9 +8,15 @@ export interface CaseStudy {
   challenges: string[];
   results: string[];
   technologies: string[];
+  aboutSection?: {
+    titlePrefix: string;
+    titleHighlight: string;
+    leadText: string;
+    paragraphs: string[];
+  };
 }
 
-export const  caseStudies: CaseStudy[] = [
+export const caseStudies: CaseStudy[] = [
   {
     id: "brand-solution",
     title: "Brand Solution",
@@ -36,6 +42,15 @@ export const  caseStudies: CaseStudy[] = [
       "Brand Strategy",
       "Consumer Psychology",
     ],
+    aboutSection: {
+      titlePrefix: "About",
+      titleHighlight: "Brand Solution",
+      leadText: "Transforming how businesses connect with their audiences through compelling brand narratives.",
+      paragraphs: [
+        "In this project, we worked closely with the partner to understand their core values and market position. Our team developed a comprehensive visual identity that resonates across all consumer touchpoints.",
+        "Through extensive market research and consumer psychology analysis, we delivered a brand strategy that not only elevated their aesthetic but also significantly improved trust and recognition.",
+      ],
+    },
   },
   {
     id: "tech-solution",
@@ -62,6 +77,15 @@ export const  caseStudies: CaseStudy[] = [
       "AWS Cloud Architecture",
       "PostgreSQL",
     ],
+    aboutSection: {
+      titlePrefix: "About",
+      titleHighlight: "Tech Solution",
+      leadText: "Engineering robust and scalable software architectures to accelerate business growth.",
+      paragraphs: [
+        "Our technology experts partnered with the client to overhaul their legacy systems, eliminating bottlenecks and optimizing performance. We focused on building a scalable architecture that could handle peak traffic with zero downtime.",
+        "By implementing modern frameworks and automated workflows, we delivered a comprehensive technical solution that significantly reduced operational costs and paved the way for future expansion.",
+      ],
+    },
   },
   {
     id: "media-solution",
@@ -88,6 +112,15 @@ export const  caseStudies: CaseStudy[] = [
       "TikTok Creative Center",
       "Content Strategy",
     ],
+    aboutSection: {
+      titlePrefix: "About",
+      titleHighlight: "Media Solution",
+      leadText: "Driving exceptional organic growth through strategic marketing and data-driven creative campaigns.",
+      paragraphs: [
+        "We designed a customized media strategy aimed at drastically reducing acquisition costs while maximizing reach and resonance. Our digital marketing team utilized advanced targeting to engage key demographics effectively.",
+        "By combining creative storytelling with rigorous optimization across Google and Meta Ads platforms, the resulting campaigns generated incredible improvements in engagement and delivered substantial new revenue.",
+      ],
+    },
   },
   {
     id: "research-solution",
@@ -114,5 +147,14 @@ export const  caseStudies: CaseStudy[] = [
       "Competitive Auditing",
       "Data Visualization",
     ],
+    aboutSection: {
+      titlePrefix: "About",
+      titleHighlight: "Research Solution",
+      leadText: "Leveraging deep market insights to uncover competitive advantages and guide strategic decisions.",
+      paragraphs: [
+        "Our research analysts dove deep into audience data to uncover hidden opportunities and clarify the competitive landscape. We identified untapped market segments through quantitative surveys and thorough qualitative user interviews.",
+        "The actionable insights we delivered allowed the client to refine their product-market fit and establish a unique, clear positioning within their industry, forming the foundation for sustained success.",
+      ],
+    },
   },
 ];

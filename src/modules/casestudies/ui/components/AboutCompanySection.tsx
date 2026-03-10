@@ -1,7 +1,9 @@
 import React from "react";
 import Image from "next/image";
+import { CaseStudy } from "@/constants/case-studies";
 
 interface AboutCompanyProps {
+  caseStudy?: CaseStudy;
   titlePrefix?: string;
   titleHighlight?: string;
   leadText?: string;
@@ -11,6 +13,7 @@ interface AboutCompanyProps {
 }
 
 export default function AboutCompanySection({
+  caseStudy,
   titlePrefix = "Best",
   titleHighlight = "AI Development Company",
   leadText = "Join the ranks of our satisfied clients – as the top AI development company in USA, Europe, UK and GCC, we deliver innovative AI solutions.",
@@ -22,6 +25,11 @@ export default function AboutCompanySection({
   imageSrc = "/line-art-team.svg", 
   imageAlt = "Team working on laptop continuous line art",
 }: AboutCompanyProps) {
+  const displayTitlePrefix = caseStudy?.aboutSection?.titlePrefix || titlePrefix;
+  const displayTitleHighlight = caseStudy?.aboutSection?.titleHighlight || titleHighlight;
+  const displayLeadText = caseStudy?.aboutSection?.leadText || leadText;
+  const displayParagraphs = caseStudy?.aboutSection?.paragraphs || paragraphs;
+
   return (
     <section className="w-full py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
@@ -29,9 +37,9 @@ export default function AboutCompanySection({
         {/* Centered Headline */}
         <div className="text-center mb-16 md:mb-24">
           <h2 className="text-4xl md:text-5xl font-extrabold font-montserrat text-gray-900 tracking-tight">
-            {titlePrefix}{" "}
+            {displayTitlePrefix}{" "}
             <span className="text-blue-600 underline decoration-blue-200 decoration-[4px] underline-offset-12">
-              {titleHighlight}
+              {displayTitleHighlight}
             </span>
           </h2>
         </div>
@@ -42,11 +50,11 @@ export default function AboutCompanySection({
           {/* Left Column: Text Content */}
           <div className="flex flex-col space-y-6">
             <p className="text-xl md:text-2xl font-bold text-gray-900 leading-snug font-inter">
-              {leadText}
+              {displayLeadText}
             </p>
             
             <div className="space-y-6">
-              {paragraphs.map((text, index) => (
+              {displayParagraphs.map((text, index) => (
                 <p 
                   key={index} 
                   className="text-lg text-gray-600 leading-relaxed font-inter"
