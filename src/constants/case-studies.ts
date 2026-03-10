@@ -14,6 +14,22 @@ export interface CaseStudy {
     leadText: string;
     paragraphs: string[];
   };
+  processSection?: {
+    titlePrefix?: string;
+    titleHighlight?: string;
+    titleSuffix?: string;
+    subtitle?: string;
+    steps?: {
+      number: string;
+      title: string;
+      description: string;
+      imageSrc: string;
+    }[];
+  };
+  teamExpertiseSection?: {
+    headline: string;
+    paragraphs: string[];
+  };
 }
 
 export const caseStudies: CaseStudy[] = [
@@ -51,6 +67,45 @@ export const caseStudies: CaseStudy[] = [
         "Through extensive market research and consumer psychology analysis, we delivered a brand strategy that not only elevated their aesthetic but also significantly improved trust and recognition.",
       ],
     },
+    processSection: {
+      titlePrefix: "Our",
+      titleHighlight: "Brand Solution",
+      titleSuffix: " Process",
+      subtitle: "Effective brand development requires a solid process. Our proven consulting process ensures that we deliver high-quality, customized brand solutions that meet your unique needs and goals",
+      steps: [
+        {
+          number: "01",
+          title: "Discovery and Analysis",
+          description: "We work with you to identify your specific needs and goals, as well as any challenges or limitations that may impact the branding solution.",
+          imageSrc: "/case-study/process1.png",
+        },
+        {
+          number: "02",
+          title: "Market Research",
+          description: "We gather and organize relevant market data to ensure that the brand strategy is accurate and effective.",
+          imageSrc: "/case-study/process2.png",
+        },
+        {
+          number: "03",
+          title: "Identity Design",
+          description: "Our team designs and builds a custom brand identity that addresses your specific needs and goals.",
+          imageSrc: "/case-study/process3.png",
+        },
+        {
+          number: "04",
+          title: "Testing and Validation",
+          description: "We thoroughly test the brand identity across various touchpoints to ensure that it performs as intended and meets your requirements.",
+          imageSrc: "/case-study/process4.png",
+        },
+      ],
+    },
+    teamExpertiseSection: {
+      headline: "Create high-quality Brand Experiences with a Highly-experienced Design Team",
+      paragraphs: [
+        "Our agency has the expertise and experience to deliver high-quality branding solutions that meet your unique needs. Our designs are impactful and efficient, designed to provide quick and reliable brand growth.",
+        "We use rigorous testing and validation processes to ensure the effectiveness of our strategies and are committed to continuously improving our solutions."
+      ]
+    },
   },
   {
     id: "tech-solution",
@@ -85,6 +140,45 @@ export const caseStudies: CaseStudy[] = [
         "Our technology experts partnered with the client to overhaul their legacy systems, eliminating bottlenecks and optimizing performance. We focused on building a scalable architecture that could handle peak traffic with zero downtime.",
         "By implementing modern frameworks and automated workflows, we delivered a comprehensive technical solution that significantly reduced operational costs and paved the way for future expansion.",
       ],
+    },
+    processSection: {
+      titlePrefix: "Our",
+      titleHighlight: "Tech Solution",
+      titleSuffix: " Process",
+      subtitle: "Effective technology development requires a solid process. Our proven consulting process ensures that we deliver high-quality, customized tech solutions that meet your unique needs and goals",
+      steps: [
+        {
+          number: "01",
+          title: "Discovery and Architecture Analysis",
+          description: "We work with you to identify your specific technical needs and goals, assessing current limitations.",
+          imageSrc: "/case-study/process1.png",
+        },
+        {
+          number: "02",
+          title: "Data and Systems Planning",
+          description: "We gather necessary requirements and map out the data and infrastructure systems.",
+          imageSrc: "/case-study/process2.png",
+        },
+        {
+          number: "03",
+          title: "Software Development",
+          description: "Our engineering team designs and builds a custom tech solution using best-in-class frameworks.",
+          imageSrc: "/case-study/process3.png",
+        },
+        {
+          number: "04",
+          title: "QA and Deployment",
+          description: "We thoroughly test the applications to ensure security, performance, and scalability before deployment.",
+          imageSrc: "/case-study/process3.png",
+        },
+      ],
+    },
+    teamExpertiseSection: {
+      headline: "Create high-quality Software Solutions with a Highly-experienced Engineering Team",
+      paragraphs: [
+        "Our agency has the expertise and experience to deliver high-quality tech solutions that meet your unique needs. Our architectures are robust and efficient, designed to provide quick and reliable performance.",
+        "We use rigorous testing and validation processes to ensure the effectiveness of our applications and are committed to continuously improving our solutions."
+      ]
     },
   },
   {
@@ -121,6 +215,45 @@ export const caseStudies: CaseStudy[] = [
         "By combining creative storytelling with rigorous optimization across Google and Meta Ads platforms, the resulting campaigns generated incredible improvements in engagement and delivered substantial new revenue.",
       ],
     },
+    processSection: {
+      titlePrefix: "Our",
+      titleHighlight: "Media Solution",
+      titleSuffix: " Process",
+      subtitle: "Effective marketing requires a solid process. Our proven strategy ensures that we deliver high-quality, targeted media solutions.",
+      steps: [
+        {
+          number: "01",
+          title: "Audience Discovery",
+          description: "We identify your target demographic and understand their digital behavior and preferences.",
+          imageSrc: "/case-study/process1.png",
+        },
+        {
+          number: "02",
+          title: "Creative Development",
+          description: "We develop compelling ad creatives and storytelling variations tailored for your specific audience.",
+          imageSrc: "/case-study/process2.png",
+        },
+        {
+          number: "03",
+          title: "Campaign Launch",
+          description: "Our performance marketing team deploys the campaigns across top digital and social platforms.",
+          imageSrc: "/case-study/process3.png",
+        },
+        {
+          number: "04",
+          title: "Optimization and Scaling",
+          description: "We monitor data constantly to optimize ad spend, lower CAC, and scale the best performing assets.",
+          imageSrc: "/case-study/process4.png",
+        },
+      ],
+    },
+    teamExpertiseSection: {
+      headline: "Create high-quality Media Campaigns with a Highly-experienced Marketing Team",
+      paragraphs: [
+        "Our agency has the expertise and experience to deliver high-quality media solutions that meet your unique needs. Our campaigns are targeted and efficient, designed to provide quick and reliable ROI.",
+        "We use rigorous testing and validation processes to ensure the effectiveness of our advertisements and are committed to continuously improving our solutions."
+      ]
+    },
   },
   {
     id: "research-solution",
@@ -155,6 +288,45 @@ export const caseStudies: CaseStudy[] = [
         "Our research analysts dove deep into audience data to uncover hidden opportunities and clarify the competitive landscape. We identified untapped market segments through quantitative surveys and thorough qualitative user interviews.",
         "The actionable insights we delivered allowed the client to refine their product-market fit and establish a unique, clear positioning within their industry, forming the foundation for sustained success.",
       ],
+    },
+    processSection: {
+      titlePrefix: "Our",
+      titleHighlight: "Research Solution",
+      titleSuffix: " Process",
+      subtitle: "Effective research requires a solid methodology. Our proven insights process ensures accurate, actionable data collection.",
+      steps: [
+        {
+          number: "01",
+          title: "Objective Definition",
+          description: "We outline the core research questions and define exactly what insights will drive business value.",
+          imageSrc: "/case-study/process1.png",
+        },
+        {
+          number: "02",
+          title: "Study Design",
+          description: "We construct accurate surveys, user interview frameworks, and select the appropriate analytical tools.",
+          imageSrc: "/case-study/process2.png",
+        },
+        {
+          number: "03",
+          title: "Data Collection",
+          description: "Our researchers gather qualitative and quantitative data from key demographics and market segments.",
+          imageSrc: "/case-study/process3.png",
+        },
+        {
+          number: "04",
+          title: "Analysis and Reporting",
+          description: "We analyze findings to synthesize actionable recommendations and present detailed competitor landscapes.",
+          imageSrc: "/case-study/process3.png",
+        },
+      ],
+    },
+    teamExpertiseSection: {
+      headline: "Create high-quality Market Insights with a Highly-experienced Research Team",
+      paragraphs: [
+        "Our agency has the expertise and experience to deliver high-quality research solutions that meet your unique needs. Our insights are accurate and efficient, designed to provide quick and reliable strategic direction.",
+        "We use rigorous testing and validation processes to ensure the effectiveness of our research and are committed to continuously improving our solutions."
+      ]
     },
   },
 ];

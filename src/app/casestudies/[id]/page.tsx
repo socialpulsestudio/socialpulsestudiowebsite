@@ -4,6 +4,8 @@ import { CheckCircle2, Cpu, Target, Trophy } from "lucide-react";
 import Link from "next/link";
 import CaseStudyHero from "@/modules/casestudies/ui/components/CaseStudyHero";
 import AboutCompanySection from "@/modules/casestudies/ui/components/AboutCompanySection";
+import ProcessSection from "@/modules/casestudies/ui/components/ProcessSection";
+import TeamExpertiseSection from "@/modules/casestudies/ui/components/TeamExpertiseSection";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -30,6 +32,16 @@ const CaseStudyPage = async ({ params }: PageProps) => {
 
       {/* About Company Section */}
       <AboutCompanySection caseStudy={caseStudy} />
+
+      {/* Process Section */}
+      {caseStudy.processSection && (
+        <ProcessSection {...caseStudy.processSection} />
+      )}
+
+      {/* Team Expertise Section */}
+      {caseStudy.teamExpertiseSection && (
+        <TeamExpertiseSection {...caseStudy.teamExpertiseSection} />
+      )}
     </main>
   );
 };
