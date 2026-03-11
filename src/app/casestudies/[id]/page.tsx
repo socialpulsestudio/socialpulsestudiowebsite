@@ -12,6 +12,7 @@ import ServicesSection from "@/modules/casestudies/ui/components/ServicesSection
 import CallToAction from "@/modules/casestudies/ui/components/CallToAction";
 import IndustryExperienceSection from "@/modules/casestudies/ui/components/IndustryExperienceSection";
 import { FAQSection } from "@/modules/home/ui/components/FAQSection";
+import TestimonialView from "@/modules/home/ui/views/testimonial-view";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -85,6 +86,9 @@ const CaseStudyPage = async ({ params }: PageProps) => {
           <FAQSection faqs={caseStudy.faqs} />
         </div>
       )}
+
+      {/* Testimonials */}
+      <TestimonialView testimonials={caseStudy.testimonials} />
     </main>
   );
 };
