@@ -22,7 +22,13 @@ const testimonials = [
 
 export default function AboutTestimonials() {
   return (
-    <section className="py-20 lg:py-32 bg-gray-50">
+    <section 
+      className="py-20 lg:py-32"
+      style={{
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    >
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="text-center mb-16">
           <SectionSubheading text="Testimonials" animated />

@@ -87,7 +87,7 @@ export default function OurProcess() {
             })}
           </div>
 
-          <style>{`
+          <style dangerouslySetInnerHTML={{ __html: `
             @keyframes cardShine {
               0% { left: -100%; top: 0; }
               50%, 100% { left: 200%; top: 0; }
@@ -119,7 +119,7 @@ export default function OurProcess() {
             .step-card:hover .shine-layer, .step-card.active-glow .shine-layer {
               animation: cardShine 2s infinite;
             }
-          `}</style>
+          `}} />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 relative z-10">
             {steps.map((step, idx) => {
