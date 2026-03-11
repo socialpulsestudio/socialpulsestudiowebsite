@@ -145,7 +145,7 @@ export default function OurProcess() {
                 </div>
 
                 {/* Step Number Badge */}
-                <div className={`absolute -top-3 -right-3 w-8 h-8 text-white rounded-full flex items-center justify-center text-xs font-bold font-mono border-4 border-white z-20 transition-all duration-300 group-hover:bg-gradient-image group-hover:shadow-[0_0_10px_rgba(212,178,255,0.8)] ${isActive ? "bg-gradient-image shadow-[0_0_10px_rgba(212,178,255,0.8)]" : "bg-gray-900"}`}>
+                <div className={`absolute -top-4 -right-4 w-12 h-12 text-white rounded-full flex items-center justify-center text-lg font-bold font-mono border-4 border-white z-20 transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_0_15px_rgba(212,178,255,0.8)] ${isActive ? "bg-black shadow-[0_0_15px_rgba(212,178,255,0.8)] scale-110" : "bg-black shadow-md"}`}>
                   {idx + 1}
                 </div>
               </div>
