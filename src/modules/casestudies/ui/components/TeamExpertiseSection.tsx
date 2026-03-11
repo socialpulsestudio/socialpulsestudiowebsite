@@ -13,8 +13,10 @@ export default function TeamExpertiseSection({
   ]
 }: TeamExpertiseProps) {
   return (
-    <section className="w-full py-24 bg-white border-y border-gray-100">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section className="w-full py-24 bg-white border-y border-gray-100 bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: "url('/image/logo-bg.png')" }}
+      >
+      <div className="max-w-7xl mx-auto px-8 md:px-2 lg:px-0">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           
           {/* Left Column: Hollow Headline */}

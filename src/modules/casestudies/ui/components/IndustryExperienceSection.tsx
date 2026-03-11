@@ -176,7 +176,7 @@ const IndustryExperienceSection: React.FC<IndustryExperienceSectionProps> = ({
 }) => {
   return (
     <div className="bg-white py-20 px-4 sm:px-6 lg:px-8 font-sans">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto px-6">
         
         {/* Header Section */}
         <div className="text-center max-w-4xl mx-auto mb-16">

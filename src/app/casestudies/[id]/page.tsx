@@ -77,7 +77,13 @@ const CaseStudyPage = async ({ params }: PageProps) => {
 
       {/* FAQ Section */}
       {caseStudy.faqs && caseStudy.faqs.length > 0 && (
-        <div className="py-24 bg-gray-50/50">
+        <div className="py-24"
+        style={{
+        // Using an off-black with 10% opacity for the dots to keep it subtle
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+        >
           <div className="container mx-auto px-4 mb-12 text-center">
             <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
               Frequently Asked <span className="text-orange-600">Questions</span>

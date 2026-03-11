@@ -86,7 +86,11 @@ export default function BusinessModelSection({
   };
 
   return (
-    <div className="bg-white py-16 px-4 sm:px-6 lg:px-8 font-sans relative">
+    <div className="bg-white py-16 px-4 sm:px-6 lg:px-8 font-sans relative"style={{
+        // Using an off-black with 10% opacity for the dots to keep it subtle
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}>
       <div className="max-w-7xl mx-auto">
         
         {/* Header Section */}
@@ -104,10 +108,10 @@ export default function BusinessModelSection({
         </div>
 
         {/* 3-Column Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16 px-8">
           {models.map((model, index) => (
             <div key={model.id}>
-              <div className="h-32 flex items-center mb-4">
+              <div className="h-42 flex items-center lg:ml-10">
                 {renderIcon(index % 3)}
               </div>
               <h3 className={`text-xl font-bold mb-6 ${model.titleColorClass || 'text-gray-900'}`}>{model.title}</h3>
@@ -118,16 +122,6 @@ export default function BusinessModelSection({
               </ul>
             </div>
           ))}
-        </div>
-      </div>
-
-      {/* Floating Chat Widget */}
-      <div className="fixed bottom-6 right-6 flex items-center gap-3 bg-white px-4 py-2 rounded-full shadow-lg border border-gray-100 cursor-pointer hover:shadow-xl transition-shadow z-50">
-        <span className="text-sm font-semibold text-gray-800">Need assistance? Chat with us!</span>
-        <div className="w-8 h-8 bg-emerald-500 rounded-full flex items-center justify-center">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 22C12 22 21 16 21 9C21 4.5 17 2 12 2C7 2 3 4.5 3 9C3 16 12 22 12 22Z"/>
-          </svg>
         </div>
       </div>
     </div>

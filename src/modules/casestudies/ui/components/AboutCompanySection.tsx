@@ -31,7 +31,9 @@ export default function AboutCompanySection({
   const displayParagraphs = caseStudy?.aboutSection?.paragraphs || paragraphs;
 
   return (
-    <section className="w-full py-20 bg-white">
+    <section className="w-full py-20 bg-white bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: "url('/image/logo-bg.png')" }}
+      >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         
         {/* Centered Headline */}

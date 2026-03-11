@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { CaseStudy } from "@/constants/case-studies";
+import BookCallButton from "@/components/ui/BookCallButton";
 
 interface CaseStudyHeroProps {
   caseStudy: CaseStudy;
@@ -16,15 +17,18 @@ export default function CaseStudyHero({ caseStudy }: CaseStudyHeroProps) {
   const accentWord = words[words.length - 1];
 
   return (
-    <section className="relative w-full min-h-[80vh] bg-white overflow-hidden flex items-center">
+    <section
+     style={{
+        // Using an off-black with 10% opacity for the dots to keep it subtle
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    className="relative w-full min-h-[80vh] bg-white overflow-hidden flex items-center">
       {/* Container */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center pt-20 pb-16">
         
         {/* Left Column: Content */}
         <div className="relative z-10 flex flex-col items-start">
-          <span className="inline-block mb-4 px-4 py-1.5 text-xs font-bold tracking-widest uppercase rounded-full bg-orange-50 text-orange-600 border border-orange-100">
-            {caseStudy.category}
-          </span>
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold font-montserrat text-gray-900 leading-[1.1] tracking-tight">
             {mainWords} <br />
             {/* Hollow Text Effect for Light Theme */}
@@ -45,12 +49,7 @@ export default function CaseStudyHero({ caseStudy }: CaseStudyHeroProps) {
 
           {/* Action Area */}
           <div className="mt-10 flex items-center gap-8">
-            <Link 
-              href="/contact" 
-              className="px-8 py-4 bg-[#FFF5D1] hover:bg-[#FFE8A1] text-gray-900 font-semibold rounded-sm transition-colors duration-300"
-            >
-              Request a Quote
-            </Link>
+            <BookCallButton text="Request a Quote" href="/contact" />
 
             {/* Decorative Arrow & Text */}
             <div className="hidden sm:flex flex-col items-center relative mt-8">

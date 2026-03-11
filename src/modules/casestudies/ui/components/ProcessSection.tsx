@@ -1,205 +1,40 @@
 import React from "react";
 import Image from "next/image";
 
-// Reusable pattern component derived from your provided SVG,
-// adjusted for the light theme using "currentColor" for easy styling.
-const DecorativePattern = ({ className = "" }: { className?: string }) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 351 351"
-    width="100%"
-    height="100%"
-    preserveAspectRatio="xMidYMid meet"
-    className={`opacity-50 ${className}`}
-  >
-    <defs>
-      <clipPath id="__lottie_element_803">
-        <rect width="351" height="351" x="0" y="0"></rect>
-      </clipPath>
-    </defs>
-    <g clipPath="url(#__lottie_element_803)">
-      {/* Mapped grid of dots from your original SVG. 
-        Simplified for brevity and React compatibility (camelCase).
-      */}
-      {[
-        [2.25, 2.25],
-        [2.25, 51.75],
-        [2.25, 101.25],
-        [2.25, 150.75],
-        [2.25, 200.25],
-        [2.25, 249.75],
-        [2.25, 299.25],
-        [2.25, 348.25],
-        [51.75, 2.25],
-        [51.75, 51.75],
-        [51.75, 101.25],
-        [51.75, 150.75],
-        [51.75, 200.25],
-        [51.75, 249.75],
-        [51.75, 299.25],
-        [51.75, 348.25],
-        [101.25, 2.25],
-        [101.25, 51.75],
-        [101.25, 101.25],
-        [101.25, 150.75],
-        [101.25, 200.25],
-        [101.25, 249.75],
-        [101.25, 299.25],
-        [101.25, 348.25],
-        [150.75, 2.25],
-        [150.75, 51.75],
-        [150.75, 101.25],
-        [150.75, 150.75],
-        [150.75, 200.25],
-        [150.75, 249.75],
-        [150.75, 299.25],
-        [150.75, 348.25],
-        [200.25, 2.25],
-        [200.25, 51.75],
-        [200.25, 101.25],
-        [200.25, 150.75],
-        [200.25, 200.25],
-        [200.25, 249.75],
-        [200.25, 299.25],
-        [200.25, 348.25],
-        [249.75, 2.25],
-        [249.75, 51.75],
-        [249.75, 101.25],
-        [249.75, 150.75],
-        [249.75, 200.25],
-        [249.75, 249.75],
-        [249.75, 299.25],
-        [249.75, 348.25],
-        [299.25, 2.25],
-        [299.25, 51.75],
-        [299.25, 101.25],
-        [299.25, 150.75],
-        [299.25, 200.25],
-        [299.25, 249.75],
-        [299.25, 299.25],
-        [299.25, 348.25],
-        [348.75, 2.25],
-        [348.75, 51.75],
-        [348.75, 101.25],
-        [348.75, 150.75],
-        [348.75, 200.25],
-        [348.75, 249.75],
-        [348.75, 299.25],
-        [348.75, 348.25],
-      ].map((pos, i) => (
-        <g key={i} transform={`matrix(1,0,0,1,${pos[0]},${pos[1]})`}>
-          <path
-            fill="currentColor"
-            d="M0,-2.25 C1.24,-2.25 2.25,-1.24 2.25,0 C2.25,1.24 1.24,2.25 0,2.25 C-1.24,2.25 -2.25,1.24 -2.25,0 C-2.25,-1.24 -1.24,-2.25 0,-2.25z"
-          />
-        </g>
-      ))}
-
-      {/* Connecting lines converted to use currentColor for styling */}
-      <g transform="matrix(1,0,0,1,175.5,175.5)">
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-173.5,-173.25 C-173.5,-173.25 -173.5,-173.08 -173.5,-172.76"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-124.06,-173.31 C-124.06,-173.31 -123.89,-173.31 -123.57,-173.31"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-25,-173.5 C-25,-173.5 -24.77,-173.5 -24.34,-173.5"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-74.25,-74.62 C-74.25,-74.62 -74.25,-74.39 -74.25,-73.97"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M173.12,-173.5 C173.12,-173.5 173.12,-173.27 173.12,-172.84"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M173,-74.5 C173,-74.5 173,-74.33 173,-74.01"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-25.25,25 C-25.25,25 -25.02,25 -24.59,25"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M173.37,123.5 C173.37,123.5 173.37,123.72 173.37,124.15"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-25.25,173 C-25.25,173 -25.25,172.83 -25.25,172.51"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-173.75,123.25 C-173.75,123.25 -173.75,123.41 -173.75,123.74"
-        />
-        <path
-          strokeLinecap="butt"
-          strokeLinejoin="miter"
-          fillOpacity="0"
-          strokeMiterlimit="4"
-          stroke="currentColor"
-          strokeWidth="2"
-          d="M-173.5,24.75 C-173.5,24.75 -173.5,24.92 -173.5,25.23"
-        />
-      </g>
-    </g>
-  </svg>
-);
+// Abstract process visuals for each step
+const ProcessVisual = ({ className = "", index = 0 }: { className?: string; index?: number }) => {
+  const visuals = [
+    // 0: Search/Discovery abstract
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <circle cx="45" cy="45" r="30" />
+      <path d="M 65 65 L 95 95" strokeWidth="8" />
+      <circle cx="45" cy="45" r="15" strokeDasharray="5 5" opacity="0.6" />
+    </svg>,
+    // 1: Data/Collection abstract
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <ellipse cx="50" cy="25" rx="35" ry="12" />
+      <path d="M 15 25 L 15 75 A 35 12 0 0 0 85 75 L 85 25" />
+      <path d="M 15 50 A 35 12 0 0 0 85 50" />
+      <circle cx="50" cy="90" r="2" fill="currentColor" opacity="0.6" />
+      <circle cx="30" cy="90" r="2" fill="currentColor" opacity="0.4" />
+      <circle cx="70" cy="90" r="2" fill="currentColor" opacity="0.4" />
+    </svg>,
+    // 2: Model/Development abstract
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <circle cx="20" cy="50" r="10" />
+      <circle cx="50" cy="20" r="10" />
+      <circle cx="50" cy="80" r="10" />
+      <circle cx="80" cy="50" r="10" />
+      <path d="M 28 44 L 42 26 M 28 56 L 42 74 M 58 26 L 72 44 M 58 74 L 72 56 M 50 30 L 50 70 M 30 50 L 70 50" opacity="0.6" />
+    </svg>,
+    // 3: Testing/Validation abstract
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M 25 50 L 45 70 L 75 30" />
+      <circle cx="50" cy="50" r="45" strokeWidth="4" strokeDasharray="10 15" opacity="0.6" />
+    </svg>
+  ];
+  return visuals[index % visuals.length];
+};
 
 interface ProcessStep {
   number: string;
@@ -255,7 +90,13 @@ export default function ProcessSection({
   if (!steps || steps.length === 0) return null;
 
   return (
-    <section className="w-full py-24 bg-gray-50 overflow-hidden">
+    <section className="w-full py-24 overflow-hidden"
+    style={{
+        // Using an off-black with 10% opacity for the dots to keep it subtle
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header Section */}
         <div className="text-center max-w-4xl mx-auto mb-20">
@@ -276,19 +117,18 @@ export default function ProcessSection({
           {steps.map((step, index) => (
             <div
               key={index}
-              className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center"
+              className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-end"
             >
               {/* Left Column: Image Area */}
               <div className="relative w-full aspect-1/2 max-w-[320px] mx-auto md:mx-0 flex justify-center items-center group">
                 {/* Decorative wireframe/shadow backdrop */}
-                <div className="absolute inset-0 bg-white rounded-[40px] shadow-2xl scale-95 opacity-50 translate-y-4 translate-x-4 transition-transform group-hover:translate-x-6 group-hover:translate-y-6" />
 
-                <div className="relative w-full h-full rounded-[40px] overflow-hidden bg-white shadow-xl border border-gray-100 z-10">
+                <div className="relative w-full h-full  overflow-hidden bg-transparent z-10">
                   <Image
                     src={step.imageSrc || "/case-study/process1.png"}
                     alt={step.title}
                     fill
-                    className="object-cover"
+                    className="object-contain"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </div>
@@ -297,8 +137,8 @@ export default function ProcessSection({
               {/* Right Column: Text & SVG Pattern */}
               <div className="relative flex flex-col justify-center">
                 {/* The SVG Pattern embedded natively - styled light gray */}
-                <div className="absolute -top-10 right-0 w-48 h-48 md:w-64 md:h-64 text-gray-200 z-0 pointer-events-none">
-                  <DecorativePattern />
+                <div className="absolute -top-80 right-0 w-48 h-48 md:w-64 md:h-64 text-gray-400 z-0 pointer-events-none opacity-40">
+                  <ProcessVisual index={index} className="w-full h-full" />
                 </div>
 
                 <div className="relative z-10">
@@ -306,7 +146,7 @@ export default function ProcessSection({
                   <span
                     className="block text-6xl md:text-7xl font-black font-montserrat mb-6"
                     style={{
-                      WebkitTextStroke: "2px #e5e7eb", // Light theme stroke outline
+                      WebkitTextStroke: "2px #000",
                       color: "transparent",
                     }}
                   >

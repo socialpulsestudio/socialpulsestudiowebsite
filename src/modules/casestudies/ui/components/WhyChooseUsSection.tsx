@@ -58,7 +58,13 @@ export default function WhyChooseUsSection({
   ],
 }: WhyChooseUsProps) {
   return (
-    <section className="w-full py-24 bg-white">
+    <section className="w-full py-24 bg-white"
+    style={{
+        // Using an off-black with 10% opacity for the dots to keep it subtle
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         
         {/* Header */}
@@ -81,7 +87,7 @@ export default function WhyChooseUsSection({
             >
               {/* Giant Watermark Number */}
               <div className="absolute right-4 top-1/2 -translate-y-1/2 select-none pointer-events-none z-0">
-                <span className="text-[8rem] md:text-[10rem] font-black font-montserrat text-gray-100/60 group-hover:text-gray-200/50 transition-colors duration-300">
+                <span className="text-[8rem] md:text-[10rem] font-black font-montserrat text-gray-300/60 group-hover:text-gray-200/50 transition-colors duration-300">
                   {reason.id}
                 </span>
               </div>
