@@ -63,12 +63,13 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
   );
 };
 
-export const FAQSection = () => {
+export const FAQSection = ({ faqs }: { faqs?: { question: string; answer: string }[] }) => {
+  const displayData = faqs && faqs.length > 0 ? faqs : faqData;
   return (
     <section className="mx-auto max-w-3xl px-6">
 
       <div className="rounded-3xl border border-gray-100 bg-white px-8 shadow-sm">
-        {faqData.map((item, index) => (
+        {displayData.map((item, index) => (
           <FAQItem key={index} question={item.question} answer={item.answer} />
         ))}
       </div>

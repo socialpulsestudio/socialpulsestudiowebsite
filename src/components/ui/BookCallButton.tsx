@@ -1,12 +1,14 @@
 import React from "react";
 import { Phone } from "lucide-react";
 import { cn } from "@/lib/utils";
+import Link from "next/link";
 
 interface BookCallButtonProps {
   className?: string;
   variant?: "primary" | "outline";
   text?: string;
   onClick?: () => void;
+  href?: string;
 }
 
 const BookCallButton = ({
@@ -14,6 +16,7 @@ const BookCallButton = ({
   variant = "primary",
   text = "Book A Call",
   onClick,
+  href = "https://calendly.com/studiossocialpulse/30min?primary_color=f3356a",
 }: BookCallButtonProps) => {
   const isOutline = variant === "outline";
 
@@ -24,11 +27,13 @@ const BookCallButton = ({
     ? "border border-gray-200 text-gray-700 bg-white hover:bg-gray-50 hover:border-gray-300 shadow-sm hover:shadow-md px-8 py-4 text-lg"
     : "bg-gradient-image text-white shadow-lg hover:shadow-xl px-8 py-3 text-base";
 
+  const isExternal = href.startsWith('http');
+
   return (
-    <a
-      href="https://calendly.com/studiossocialpulse/30min?primary_color=f3356a"
-      target="_blank"
-      rel="noopener noreferrer"
+    <Link
+      href={href}
+      target={isExternal ? "_blank" : undefined}
+      rel={isExternal ? "noopener noreferrer" : undefined}
       className={cn(baseStyles, variantStyles, className)}
       onClick={onClick}
     >
@@ -45,7 +50,7 @@ const BookCallButton = ({
       <div className="absolute right-5 opacity-0 translate-x-2 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-300 ease-in-out flex items-center justify-center">
         <Phone size={18} className="shrink-0" />
       </div>
-    </a>
+    </Link>
   );
 };
 

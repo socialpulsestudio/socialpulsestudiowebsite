@@ -27,24 +27,30 @@ const reasons = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="py-20 bg-gray-900 text-white relative overflow-hidden">
+    <section 
+      className="py-20 text-gray-900 relative overflow-hidden"
+      style={{
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    >
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-1/3 h-full bg-indigo-900/20 blur-3xl pointer-events-none"></div>
-      <div className="absolute bottom-0 left-0 w-1/3 h-full bg-purple-900/20 blur-3xl pointer-events-none"></div>
+      <div className="absolute top-0 right-0 w-1/3 h-full bg-indigo-100/50 blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-0 left-0 w-1/3 h-full bg-purple-100/50 blur-3xl pointer-events-none"></div>
 
       <div className="container mx-auto px-4 max-w-7xl relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div className="space-y-8">
             <SectionSubheading
               text="Why Choose Us"
-              className="text-indigo-400"
+              className="text-indigo-600"
               animated
             />
             <h2 className="font-montserrat text-4xl lg:text-5xl font-bold leading-tight">
               Partner with a Team That{" "}
-              <span className="text-indigo-400">Delivers Results</span>
+              <span className="text-indigo-600">Delivers Results</span>
             </h2>
-            <p className="font-inter text-gray-400 text-lg leading-relaxed">
+            <p className="font-inter text-gray-600 text-lg leading-relaxed">
               We don't just build websites or run ads. We build digital
               ecosystems designed for scalable growth.
             </p>
@@ -53,15 +59,15 @@ export default function WhyChooseUs() {
               {reasons.map((reason, idx) => (
                 <div
                   key={idx}
-                  className="bg-white/5 p-6 rounded-xl border border-white/10 hover:bg-white/10 transition-colors"
+                  className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-all"
                 >
-                  <div className="mb-4 bg-indigo-500/20 w-12 h-12 rounded-lg flex items-center justify-center">
+                  <div className="mb-4 bg-indigo-50 w-12 h-12 rounded-lg flex items-center justify-center">
                     {reason.icon}
                   </div>
-                  <h3 className="font-bold text-xl mb-2 font-montserrat">
+                  <h3 className="font-bold text-xl mb-2 font-montserrat text-gray-900">
                     {reason.title}
                   </h3>
-                  <p className="text-gray-400 text-sm font-inter">
+                  <p className="text-gray-600 text-sm font-inter">
                     {reason.description}
                   </p>
                 </div>
@@ -73,12 +79,12 @@ export default function WhyChooseUs() {
             {/* Abstract visual representation instead of generic image */}
             <div className="grid grid-cols-2 gap-4 h-full">
               <div className="space-y-4 pt-12">
-                <div className="bg-white/5 h-40 rounded-2xl w-full"></div>
-                <div className="bg-indigo-600 h-64 rounded-2xl w-full opacity-80"></div>
+                <div className="border border-gray-100 bg-white shadow-sm h-40 rounded-2xl w-full"></div>
+                <div className="bg-indigo-600 h-64 rounded-2xl w-full opacity-80 shadow-md"></div>
               </div>
               <div className="space-y-4">
-                <div className="bg-purple-600 h-56 rounded-2xl w-full opacity-80"></div>
-                <div className="bg-white/5 h-48 rounded-2xl w-full"></div>
+                <div className="bg-purple-600 h-56 rounded-2xl w-full opacity-80 shadow-md"></div>
+                <div className="border border-gray-100 bg-white shadow-sm h-48 rounded-2xl w-full"></div>
               </div>
             </div>
           </div>

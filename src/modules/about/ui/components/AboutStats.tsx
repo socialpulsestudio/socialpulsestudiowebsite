@@ -11,7 +11,13 @@ const stats = [
 
 export default function AboutStats() {
   return (
-    <section className="py-20 bg-gray-50">
+    <section 
+      className="py-20"
+      style={{
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    >
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <SectionSubheading text="Our Impact" />

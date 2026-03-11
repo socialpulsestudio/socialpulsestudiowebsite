@@ -3,9 +3,13 @@ import SectionTitle from "@/components/section/Sectiontitle ";
 import { Star } from "lucide-react";
 import React from "react";
 import ServicesMarquee from "../components/ServicesMarquee";
-import TestimonialMarquee from "../components/TestimonialMarquee";
+import TestimonialMarquee, { Testimonial } from "../components/TestimonialMarquee";
 
-const TestimonialView = () => {
+interface TestimonialViewProps {
+  testimonials?: Testimonial[];
+}
+
+const TestimonialView = ({ testimonials }: TestimonialViewProps) => {
   return (
     <div
       className="w-full py-10 px-4 bg-cover bg-center bg-no-repeat"
@@ -22,7 +26,7 @@ const TestimonialView = () => {
       </div>
 
       <div className="w-full mt-12">
-        <TestimonialMarquee />
+        <TestimonialMarquee testimonials={testimonials} />
       </div>
     </div>
   );
