@@ -12,7 +12,7 @@ interface TestimonialViewProps {
 const TestimonialView = ({ testimonials }: TestimonialViewProps) => {
   return (
     <div
-      className="w-full py-10 px-4 bg-cover bg-center bg-no-repeat"
+      className="w-full py-10 px-4 bg-contain bg-center bg-no-repeat"
       style={{ backgroundImage: "url('/image/logo-bg.png')" }}
     >
       <div className="w-full flex justify-center gap-2 flex-col items-center">

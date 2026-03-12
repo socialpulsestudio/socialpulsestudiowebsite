@@ -3,30 +3,33 @@ import React from "react";
 
 // Replace these with your actual logo imports or URLs
 const dummyLogos = {
-  react: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",
-  next: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg",
-  google:
-    "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
+  utsav: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256200/image-removebg-preview_8_rziqrw.svg",
+  udhyam: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_4_qidvbs.svg",
+  learnmate:
+    "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_7_r4idnq.svg",
   microsoft:
-    "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
-  amazon:
-    "https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg",
-  netflix:
-    "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+    "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_6_aznmzz.svg",
+  jnanagni:
+    "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773257369/image-removebg-preview_1_s00eds.svg",
+  acmegrade:
+    "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_5_ms265e.svg",
+    physicswallah: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773257145/images-removebg-preview_bgroax.svg",
+    margdarshan: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773271499/about-shape-1_visnmc.svg",
+    gateplus: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773272086/6qIIG01_kvnbgs.svg"
 };
 
 const companyList1 = [
-  { name: "React", logo: dummyLogos.react },
-  { name: "Next.js", logo: dummyLogos.next },
-  { name: "Google", logo: dummyLogos.google },
-  { name: "Microsoft", logo: dummyLogos.microsoft },
+  { name: "Utsav", logo: dummyLogos.utsav },
+  { name: "Udhyam", logo: dummyLogos.udhyam },
+  { name: "Learnmate", logo: dummyLogos.learnmate },
+  { name: "Jnanagni", logo: dummyLogos.jnanagni },
 ];
 
 const companyList2 = [
-  { name: "Amazon", logo: dummyLogos.amazon },
-  { name: "Netflix", logo: dummyLogos.netflix },
-  { name: "Vercel", logo: dummyLogos.next }, // reusing for demo
-  { name: "OpenAI", logo: dummyLogos.react }, // reusing for demo
+  { name: "Acmegrade", logo: dummyLogos.acmegrade },
+  { name: "Physics Wallah", logo: dummyLogos.physicswallah },
+  { name: "Margdarshan", logo: dummyLogos.margdarshan },
+  { name: "Gate Plus", logo: dummyLogos.gateplus },
 ];
 
 const CompanyItem = ({ name, logo }: { name: string; logo: string }) => {

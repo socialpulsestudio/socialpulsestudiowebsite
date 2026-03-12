@@ -32,7 +32,7 @@ export default function AboutStats() {
               key={index}
               className="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow text-center border border-gray-100"
             >
-              <div className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600 mb-2 font-montserrat">
+              <div className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] mb-2 font-montserrat">
                 {stat.value}
               </div>
               <p className="text-gray-600 font-medium font-inter">

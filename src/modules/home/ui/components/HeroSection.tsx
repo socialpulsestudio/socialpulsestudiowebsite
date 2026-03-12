@@ -12,9 +12,11 @@ export default function HeroSection() {
             <span className="block text-xl md:text-2xl lg:text-3xl mb-1 text-gray-900">
               Digital Growth & Software Solutions for
             </span>
-            <span className="block text-5xl md:text-7xl lg:text-[110px] bg-linear-to-l from-orange-600 via-pink-600 to-blue-600 bg-clip-text text-transparent mt-2 leading-none">
-              Modern Brands
-            </span>
+<span className="block text-5xl md:text-7xl lg:text-[110px] 
+bg-gradient-to-l from-[#3B82F6] via-[#6366F1] to-[#4F46E5] 
+bg-clip-text text-transparent mt-2 leading-none">
+  Modern Brands
+</span>
           </h1>
 
           {/* Description */}
@@ -26,11 +28,7 @@ export default function HeroSection() {
 
         {/* CTA Buttons */}
         <div className="flex flex-col w-full sm:flex-row items-center justify-center mt-8 gap-4 sm:gap-0 max-w-2xl mx-auto">
-          <div className="flex sm:flex-1 justify-center sm:justify-end sm:pr-2">
-            <button className="bg-gradient-image text-white px-8 py-4 rounded-full font-semibold text-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl active:scale-95 cursor-pointer">
-              Start Your Growth Journey
-            </button>
-          </div>
+          <div className="flex sm:flex-1 justify-center sm:justify-end sm:pr-2"> <button className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white px-8 py-4 rounded-full font-semibold text-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl active:scale-95 hover:shadow-[0_0_25px_rgba(79,70,229,0.6)] cursor-pointer"> Start Your Growth Journey </button> </div>
           <div className="flex sm:flex-1 justify-center sm:justify-start sm:pl-2">
             <BookCallButton text="Book a Free Strategy Call" variant="outline" />
           </div>
@@ -42,9 +40,13 @@ export default function HeroSection() {
           <div className="inline-flex items-center gap-3 px-5 py-2 transition-all ">
             <div className="flex -space-x-3">
               {[
-                "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",
-                "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg",
-                "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
+                "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_4_qidvbs.svg",
+                "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256200/image-removebg-preview_8_rziqrw.svg",
+                "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_7_r4idnq.svg",
+                "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_6_aznmzz.svg",
+                "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_2_lkhqy1.svg",
+                "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_5_ms265e.svg",
+                "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773256199/image-removebg-preview_3_dctu9b.svg",
               ].map((logo, i) => (
                 <div
                   key={i}

@@ -87,7 +87,7 @@ export default function ContactPage() {
                   href="mailto:hello@ignite.com"
                   className="font-inter font-semibold text-gray-900 text-sm hover:underline"
                 >
-                  hello@ignite.com
+                  support@socialpulsestudios.in
                 </a>
               </div>
 
@@ -96,16 +96,16 @@ export default function ContactPage() {
                 <div className="flex items-center gap-3 mb-1">
                   <MapPin className="w-5 h-5 text-gray-900" />
                   <h3 className="font-montserrat font-bold text-gray-900 text-lg">
-                    Visit us
+                    Location
                   </h3>
                 </div>
-                <p className="font-inter text-gray-500 text-sm mb-1">
+                {/* <p className="font-inter text-gray-500 text-sm mb-1">
                   Come say hello at our office HQ.
-                </p>
+                </p> */}
                 <p className="font-inter font-semibold text-gray-900 text-sm leading-relaxed">
-                  100 Smith Street
+                 Amaya Complex, Sector 62,
                   <br />
-                  Collingwood VIC 3066 AU
+                  Noida, U.P.
                 </p>
               </div>
 
@@ -118,29 +118,28 @@ export default function ContactPage() {
                   </h3>
                 </div>
                 <p className="font-inter text-gray-500 text-sm mb-1">
-                  Mon-Fri from 8am to 5pm.
+                  Mon-Fri from 09:00 AM to 07:00 PM.
                 </p>
                 <a
-                  href="tel:+15550000000"
+                  href="tel:+91 9263542292"
                   className="font-inter font-semibold text-gray-900 text-sm hover:underline"
                 >
-                  +1 (555) 000-0000
-                </a>
+                  +91 9263542292,+91 8423702770                </a>
               </div>
             </div>
           </div>
 
           {/* Social Icons */}
           <div className="flex gap-5 mt-12 lg:mt-0">
-            <SocialIcon icon={<Linkedin size={20} />} href="#" />
-            <SocialIcon icon={<Twitter size={20} />} href="#" />
-            <SocialIcon icon={<Instagram size={20} />} href="#" />
-            <SocialIcon icon={<Facebook size={20} />} href="#" />
+            <SocialIcon icon={<Linkedin size={20} />} href="https://www.linkedin.com/company/social-pulse-studios/" />
+            {/* <SocialIcon icon={<Twitter size={20} />} href="#" /> */}
+            <SocialIcon icon={<Instagram size={20} />} href="https://www.instagram.com/socialpulse.studios/" />
+            {/* <SocialIcon icon={<Facebook size={20} />} href="#" /> */}
           </div>
         </div>
 
         {/* RIGHT COLUMN: Form with Brand Gradient */}
-        <div className="w-full lg:w-[60%] p-8 md:p-12 lg:p-16 relative bg-linear-to-br from-orange-300 via-pink-400 to-purple-500">
+        <div className="w-full lg:w-[60%] p-8 md:p-12 lg:p-16 relative bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5]">
           <div className="relative z-10 h-full flex flex-col justify-center max-w-lg mx-auto lg:mx-0">
             <div className="mb-10 text-white">
               <h2 className="font-montserrat text-3xl md:text-4xl lg:text-[42px] font-bold leading-[1.1] mb-4">

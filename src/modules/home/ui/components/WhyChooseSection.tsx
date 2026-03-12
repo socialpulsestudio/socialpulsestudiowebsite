@@ -11,43 +11,7 @@ interface FeatureCard {
   bgColor: string;
 }
 
-const features: FeatureCard[] = [
-  {
-    id: 1,
-    title: "500+ Projects Delivered",
-    description: "",
-    icon: "/image/icon1.png",
-    bgColor: "bg-linear-to-br from-white to-orange-50/50",
-  },
-  {
-    id: 2,
-    title: "120+ Satisfied Clients",
-    description: "",
-    icon: "/image/icon2.png",
-    bgColor: "bg-linear-to-br from-blue-400 to-purple-400",
-  },
-  {
-    id: 3,
-    title: "95% Client Retention",
-    description: "",
-    icon: "/image/img5.png",
-    bgColor: "bg-linear-to-br from-white to-purple-50/50",
-  },
-  {
-    id: 4,
-    title: "Industry-agnostic Experience",
-    description: "",
-    icon: "/image/icon3.png",
-    bgColor: "bg-linear-to-br from-pink-400/80 to-orange-300/80",
-  },
-  {
-    id: 5,
-    title: "Data-Driven Growth Strategy",
-    description: "",
-    icon: "/image/icon4.png",
-    bgColor: "bg-linear-to-br from-white to-gray-50",
-  },
-];
+const features: FeatureCard[] = [ { id: 1, title: "500+ Projects Delivered", description: "", icon: "/image/icon1.png", bgColor: "bg-gradient-to-br from-white to-blue-50/50", }, { id: 2, title: "120+ Satisfied Clients", description: "", icon: "/image/icon2.png", bgColor: "bg-gradient-to-br from-[#3B82F6] to-[#6366F1]", }, { id: 3, title: "95% Client Retention", description: "", icon: "/image/img5.png", bgColor: "bg-gradient-to-br from-white to-indigo-50/50", }, { id: 4, title: "Industry-agnostic Experience", description: "", icon: "/image/icon3.png", bgColor: "bg-gradient-to-br from-[#6366F1]/80 to-[#4F46E5]/80", }, { id: 5, title: "Data-Driven Growth Strategy", description: "", icon: "/image/icon4.png", bgColor: "bg-gradient-to-br from-white to-gray-50", }, ];
 
 const WhyChooseSection = () => {
   return (

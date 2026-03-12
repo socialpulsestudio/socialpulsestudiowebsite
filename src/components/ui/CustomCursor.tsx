@@ -54,13 +54,7 @@ const CustomCursor = () => {
   if (!isVisible || isMobile) return null;
 
   return (
-    <motion.div
-      className="bg-gradient-image pointer-events-none fixed top-0 left-0 z-[9999] h-3 w-3 rounded-full shadow-[0_0_15px_rgba(255,196,188,0.5)]"
-      style={{
-        x: cursorXSpring,
-        y: cursorYSpring,
-      }}
-    />
+    <motion.div className="pointer-events-none fixed top-0 left-0 z-[9999] h-3 w-3 rounded-full bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] shadow-[0_0_18px_rgba(79,70,229,0.7)]" style={{ x: cursorXSpring, y: cursorYSpring, }} />
   );
 };
 

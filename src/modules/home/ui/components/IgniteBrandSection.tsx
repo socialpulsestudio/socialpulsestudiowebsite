@@ -31,7 +31,7 @@ const IgniteBrandSection = () => {
             Ignite Your Brand.
           </h2>
           <p className="text-4xl md:text-4xl lg:text-[40px] font-bold font-montserrat">
-            <span className="bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
               Inspire Your Audience
             </span>
             <span className="text-gray-900">.</span>
@@ -56,11 +56,11 @@ const IgniteBrandSection = () => {
                 }}
               />
               {/* Dark Overlay on bottom only */}
-              <div className="absolute inset-x-0 bottom-0 h-2/3 bg-linear-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
+              <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
 
               {/* Arrow Button */}
               <div className="flex justify-end mb-auto relative z-10">
-                <div className="p-3 rounded-lg bg-gradient-image transition-colors duration-300">
+                <div className="p-3 rounded-lg bg-gradient-to-r from-blue-500 via-indigo-500 to-blue-700 transition-all duration-300">
                   <ArrowUpRight className="w-5 h-5 text-white" />
                 </div>
               </div>
