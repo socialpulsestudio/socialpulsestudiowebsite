@@ -5,6 +5,7 @@ export interface CaseStudy {
   fullDescription: string;
   category: string;
   image: string;
+  icon: any; // Using any to avoid circular dependency or complex Lucide types in constant file
   challenges: string[];
   results: string[];
   technologies: string[];
@@ -98,6 +99,7 @@ export const caseStudies: CaseStudy[] = [
     fullDescription:
       "Our Brand Solution approach focuses on creating a cohesive and compelling narrative for your business. We dive deep into market research, audience psychology, and competitive landscapes to build a brand that resonates and lasts.",
     image: "/image/brand-case-study.png",
+    icon: "Sparkles",
     challenges: [
       "Fragmented brand identity across multiple platforms",
       "Low consumer trust and recognition",
@@ -337,6 +339,7 @@ export const caseStudies: CaseStudy[] = [
     fullDescription:
       "We build robust, scalable technical architectures that solve complex business problems. From custom ERP systems to high-performance web applications, our tech solutions are engineered for growth.",
     image: "/image/tech-case-study.png",
+    icon: "Cpu",
     challenges: [
       "Outdated legacy systems slowing down operations",
       "Scalability issues during peak traffic",
@@ -575,6 +578,7 @@ export const caseStudies: CaseStudy[] = [
     fullDescription:
       "Our Media Solution combines data-driven advertising with creative storytelling. We optimize every penny of your ad spend to ensure maximum Reach, Resonance, and Return on Investment.",
     image: "/image/media-case-study.png",
+    icon: "Megaphone",
     challenges: [
       "High Customer Acquisition Cost (CAC)",
       "Low engagement rates on social media content",
@@ -783,6 +787,7 @@ export const caseStudies: CaseStudy[] = [
     fullDescription:
       "Data is the backbone of every successful strategy. Our Research Solution provides the clarity you need to make informed decisions and stay ahead of the competition.",
     image: "/image/research-case-study.png",
+    icon: "Search",
     challenges: [
       "Lack of understanding of emerging market trends",
       "Uncertainty about customer pain points",
