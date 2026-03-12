@@ -15,29 +15,29 @@ import BookCallButton from "../ui/BookCallButton";
 
 const allServices = [
   // IT Services
-  { title: "Custom Software Development", icon: Code, category: "IT" },
-  { title: "Enterprise Platform Development", icon: Layers, category: "IT" },
-  { title: "Web Application Development", icon: Layout, category: "IT" },
-  { title: "Mobile App Development", icon: Smartphone, category: "IT" },
-  { title: "CRM & ERP Solutions", icon: Database, category: "IT" },
-  { title: "Cloud Solutions & DevOps", icon: Cloud, category: "IT" },
-  { title: "AI & Automation Systems", icon: Cpu, category: "IT" },
-  { title: "SaaS Product Development", icon: Rocket, category: "IT" },
-  { title: "System Integration", icon: Network, category: "IT" },
-  { title: "UI/UX Product Design", icon: Palette, category: "IT" },
-  { title: "Website Development & Engineering", icon: Globe, category: "IT" },
+  { id: "custom-software-development", title: "Custom Software Development", icon: Code, category: "IT" },
+  { id: "enterprise-platform-development", title: "Enterprise Platform Development", icon: Layers, category: "IT" },
+  { id: "web-application-development", title: "Web Application Development", icon: Layout, category: "IT" },
+  { id: "mobile-app-development", title: "Mobile App Development", icon: Smartphone, category: "IT" },
+  { id: "crm-erp-solutions", title: "CRM & ERP Solutions", icon: Database, category: "IT" },
+  { id: "cloud-solutions-devops", title: "Cloud Solutions & DevOps", icon: Cloud, category: "IT" },
+  { id: "ai-automation-systems", title: "AI & Automation Systems", icon: Cpu, category: "IT" },
+  { id: "saas-product-development", title: "SaaS Product Development", icon: Rocket, category: "IT" },
+  { id: "system-integration", title: "System Integration", icon: Network, category: "IT" },
+  { id: "ui-ux-product-design", title: "UI/UX Product Design", icon: Palette, category: "IT" },
+  { id: "website-development-engineering", title: "Website Development & Engineering", icon: Globe, category: "IT" },
   
   // Marketing Services
-  { title: "Performance Marketing", icon: TrendingUp, category: "Marketing" },
-  { title: "Search Engine Optimization (SEO)", icon: Search, category: "Marketing" },
-  { title: "Social Media Management", icon: Share2, category: "Marketing" },
-  { title: "Paid Advertising (Meta, Google, LinkedIn)", icon: Megaphone, category: "Marketing" },
-  { title: "Brand Strategy & Positioning", icon: Target, category: "Marketing" },
-  { title: "Content Marketing", icon: FileText, category: "Marketing" },
-  { title: "Email Marketing & Funnel Automation", icon: Mail, category: "Marketing" },
-  { title: "Conversion Rate Optimization", icon: MousePointerClick, category: "Marketing" },
-  { title: "Lead Generation Campaigns", icon: Users, category: "Marketing" },
-  { title: "Analytics & Data-Driven Growth Strategy", icon: BarChart, category: "Marketing" },
+  { id: "performance-marketing", title: "Performance Marketing", icon: TrendingUp, category: "Marketing" },
+  { id: "seo", title: "Search Engine Optimization (SEO)", icon: Search, category: "Marketing" },
+  { id: "social-media-management", title: "Social Media Management", icon: Share2, category: "Marketing" },
+  { id: "paid-advertising", title: "Paid Advertising (Meta, Google, LinkedIn)", icon: Megaphone, category: "Marketing" },
+  { id: "brand-strategy-positioning", title: "Brand Strategy & Positioning", icon: Target, category: "Marketing" },
+  { id: "content-marketing", title: "Content Marketing", icon: FileText, category: "Marketing" },
+  { id: "email-marketing-funnel-automation", title: "Email Marketing & Funnel Automation", icon: Mail, category: "Marketing" },
+  { id: "conversion-rate-optimization", title: "Conversion Rate Optimization", icon: MousePointerClick, category: "Marketing" },
+  { id: "lead-generation-campaigns", title: "Lead Generation Campaigns", icon: Users, category: "Marketing" },
+  { id: "analytics-growth-strategy", title: "Analytics & Data-Driven Growth Strategy", icon: BarChart, category: "Marketing" },
 ];
 
 // Left-side category definitions
@@ -167,7 +167,7 @@ const Navbar = () => {
                             .map((service, i) => (
                               <Link 
                                 key={i} 
-                                href="#" 
+                                href={`/casestudies/${service.id}`} 
                                 className="text-[15px] md:text-[16px] text-neutral-700 hover:text-indigo-600 transition-colors flex items-center gap-2 group"
                               >
                                 <span className="text-neutral-400 group-hover:text-indigo-500 transition-colors shrink-0">
@@ -275,7 +275,7 @@ const Navbar = () => {
                                     {allServices
                                       .filter(s => s.category === cat.id)
                                       .map((service, i) => (
-                                        <Link key={i} href="#" className="flex items-center gap-2 text-neutral-600 text-[15px] hover:text-indigo-600">
+                                        <Link key={i} href={`/casestudies/${service.id}`} className="flex items-center gap-2 text-neutral-600 text-[15px] hover:text-indigo-600">
                                           <service.icon size={14} className="opacity-50 shrink-0" />
                                           {service.title}
                                         </Link>

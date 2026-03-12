@@ -987,4 +987,632 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
   },
+  {
+    id: "custom-software-development",
+    title: "Custom Software Development",
+    category: "IT",
+    description: "Tailored software solutions designed to solve your unique business challenges.",
+    fullDescription: "We build bespoke software applications from the ground up, ensuring they align perfectly with your business processes and goals. Our development team focuses on scalability, security, and performance.",
+    image: "/image/tech-case-study.png",
+    icon: "Code",
+    challenges: [
+      "Rigid off-the-shelf software failing to meet specific needs",
+      "Manual processes slowing down operations",
+      "Integration issues with existing systems"
+    ],
+    results: [
+      "100% alignment with business workflows",
+      "Significant increase in operational efficiency",
+      "Seamless integration with legacy systems"
+    ],
+    technologies: ["React", "Node.js", "PostgreSQL", "AWS"],
+    aboutSection: {
+      titlePrefix: "About",
+      titleHighlight: "Custom Software",
+      leadText: "Building the digital foundation for your business success.",
+      paragraphs: [
+        "Every business has unique requirements that standard software often fails to address. Our custom software development service bridges this gap by creating tailored solutions that fit your specific needs.",
+        "From initial concept to deployment and maintenance, we work closely with you to ensure the final product delivers maximum value and scales with your growth."
+      ]
+    },
+    processSection: {
+      titlePrefix: "Our",
+      titleHighlight: "Development",
+      titleSuffix: " Process",
+      steps: [
+        { number: "01", title: "Discovery", description: "In-depth analysis of your business needs.", imageSrc: "/case-study/process1.png" },
+        { number: "02", title: "Design", description: "Architecting the solution and UI/UX.", imageSrc: "/case-study/process2.png" },
+        { number: "03", title: "Development", description: "Agile coding and regular updates.", imageSrc: "/case-study/process3.png" },
+        { number: "04", title: "Testing", description: "Rigorous QA and user acceptance testing.", imageSrc: "/case-study/process3.png" }
+      ]
+    },
+    servicesSection: {
+      titleHighlight: "Core Services",
+      services: [
+        { id: "1", title: "Web Apps", colorClass: "text-blue-600", iconName: "Globe" },
+        { id: "2", title: "Mobile Apps", colorClass: "text-indigo-600", iconName: "Smartphone" },
+        { id: "3", title: "Enterprise Tools", colorClass: "text-purple-600", iconName: "Layers" }
+      ]
+    }
+  },
+  {
+    id: "enterprise-platform-development",
+    title: "Enterprise Platform Development",
+    category: "IT",
+    description: "Robust and scalable platforms for large-scale enterprise operations.",
+    fullDescription: "Our enterprise platform development service focuses on creating high-performance, secure, and integrated platforms that support complex business processes at scale.",
+    image: "/image/tech-case-study.png",
+    icon: "Layers",
+    challenges: [
+      "Fragmented enterprise data and systems",
+      "Low scalability under high load",
+      "Complex security and compliance requirements"
+    ],
+    results: [
+      "Unified enterprise data architecture",
+      "99.9% platform availability",
+      "Full compliance with industry standards"
+    ],
+    technologies: ["Java/Spring Boot", "Microservices", "Docker", "Kubernetes"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Enterprise Platforms",
+        leadText: "Empowering large-scale organizations with modern digital ecosystems.",
+        paragraphs: [
+            "Modern enterprises require robust platforms that can handle massive data and concurrent users. We specialize in building these foundations to ensure your business remains agile and competitive.",
+            "Our focus on microservices and cloud-native architecture ensures your platform can evolve alongside your business."
+        ]
+    }
+  },
+  {
+    id: "web-application-development",
+    title: "Web Application Development",
+    category: "IT",
+    description: "High-performance web applications built with modern frameworks.",
+    fullDescription: "We create interactive, responsive, and lightning-fast web applications that provide exceptional user experiences across all devices and browsers.",
+    image: "/image/tech-case-study.png",
+    icon: "Layout",
+    challenges: [
+      "Slow page load times affecting conversion",
+      "Poor mobile responsiveness",
+      "Difficult to maintain legacy code"
+    ],
+    results: [
+        "Sub-2s page load times",
+        "Perfect Lighthouse performance scores",
+        "Significant increase in user engagement"
+    ],
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Web Applications",
+        leadText: "Crafting the next generation of web experiences.",
+        paragraphs: [
+            "A web application is often the primary touchpoint for your users. We ensure it's fast, intuitive, and reliable, helping you achieve your business objectives through superior digital experiences.",
+            "Using the latest technologies like Next.js and React, we build applications that are as powerful as they are beautiful."
+        ]
+    }
+  },
+  {
+    id: "mobile-app-development",
+    title: "Mobile App Development",
+    category: "IT",
+    description: "Native and cross-platform mobile apps for iOS and Android.",
+    fullDescription: "From native Swift/Kotlin to cross-platform Flutter/React Native, we build mobile apps that users love and businesses rely on.",
+    image: "/image/tech-case-study.png",
+    icon: "Smartphone",
+    challenges: [
+      "High cost of maintaining dual codebases",
+      "Poor app performance on low-end devices",
+      "Low user retention rates"
+    ],
+    results: [
+        "50% reduction in development costs via cross-platform solutions",
+        "Top-rated performance on both iOS and Android",
+        "40% increase in mobile-driven revenue"
+    ],
+    technologies: ["React Native", "Flutter", "Swift", "Kotlin"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Mobile Solutions",
+        leadText: "Putting your business in your customers' pockets.",
+        paragraphs: [
+            "The world is mobile-first. We help you stay ahead by building mobile applications that provide value directly to your users wherever they are.",
+            "Our expertise in both native and cross-platform development allows us to recommend the best path for your specific budget and requirements."
+        ]
+    }
+  },
+  {
+    id: "crm-erp-solutions",
+    title: "CRM & ERP Solutions",
+    category: "IT",
+    description: "Centralize your business operations with custom CRM and ERP systems.",
+    fullDescription: "We design and implement custom CRM and ERP solutions that streamline your workflows, from customer relationship management to resource planning.",
+    image: "/image/tech-case-study.png",
+    icon: "Database",
+    challenges: [
+      "Inconsistent customer data across departments",
+      "Inefficient resource allocation",
+      "Lack of real-time operational visibility"
+    ],
+    results: [
+        "360-degree view of customer interactions",
+        "Automated resource planning and forecasting",
+        "Data-driven decision making across the organization"
+    ],
+    technologies: ["Python/Django", "PostgreSQL", "ERPNext", "Cloud Infrastructure"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Operational Excellence",
+        leadText: "Streamlining your business from the inside out.",
+        paragraphs: [
+            "Efficiency is the key to scaling. Our custom CRM and ERP solutions provide the tools you need to manage your business effectively and grow without friction.",
+            "We integrate your various business functions into a single, cohesive system that provides real-time insights and automation."
+        ]
+    }
+  },
+  {
+    id: "cloud-solutions-devops",
+    title: "Cloud Solutions & DevOps",
+    category: "IT",
+    description: "Modern cloud infrastructure and automated deployment pipelines.",
+    fullDescription: "Optimize your infrastructure with cloud-native solutions and DevOps practices that ensure reliability, security, and rapid delivery.",
+    image: "/image/tech-case-study.png",
+    icon: "Cloud",
+    challenges: [
+      "Manual deployment processes prone to error",
+      "Inconsistent server environments",
+      "High infrastructure costs"
+    ],
+    results: [
+        "Fully automated CI/CD pipelines",
+        "99.99% infrastructure uptime",
+        "30% reduction in cloud spend through optimization"
+    ],
+    technologies: ["AWS", "Azure", "Terraform", "GitHub Actions"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Cloud & DevOps",
+        leadText: "Accelerating innovation through automated delivery.",
+        paragraphs: [
+            "DevOps is more than just tools; it's a culture of continuous improvement. We help you implement the processes and infrastructure needed to deliver value faster and more reliably.",
+            "Our cloud experts ensure your applications are always available, secure, and cost-optimized."
+        ]
+    }
+  },
+  {
+    id: "ai-automation-systems",
+    title: "AI & Automation Systems",
+    category: "IT",
+    description: "Intelligent automation and AI-driven solutions for business efficiency.",
+    fullDescription: "We leverage artificial intelligence and machine learning to automate complex tasks, provide predictive insights, and enhance decision-making processes.",
+    image: "/image/tech-case-study.png",
+    icon: "Cpu",
+    challenges: [
+      "Repetitive manual tasks prone to human error",
+      "Massive data sets without actionable insights",
+      "Need for 24/7 automated customer support"
+    ],
+    results: [
+        "70% reduction in manual data entry time",
+        "Predictive maintenance reducing downtime by 25%",
+        "Implemented AI chatbots handling 80% of common queries"
+    ],
+    technologies: ["Python", "TensorFlow", "OpenAI API", "Hugging Face"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "AI & Automation",
+        leadText: "Bringing intelligence to your business operations.",
+        paragraphs: [
+            "AI is no longer the future; it's the present. We help you identify the best opportunities for AI implementation in your business to drive efficiency and gain a competitive edge.",
+            "Our focus is on practical, high-impact AI solutions that deliver measurable ROI."
+        ]
+    }
+  },
+  {
+    id: "saas-product-development",
+    title: "SaaS Product Development",
+    category: "IT",
+    description: "Multi-tenant software-as-a-service platforms built for scale.",
+    fullDescription: "We build complete SaaS solutions, from multi-tenant architecture and subscription management to high-availability infrastructure.",
+    image: "/image/tech-case-study.png",
+    icon: "Rocket",
+    challenges: [
+      "Building a scalable multi-tenant architecture",
+      "Complex billing and subscription logic",
+      "Ensuring high performance for global users"
+    ],
+    results: [
+        "Launched MVP in under 4 months",
+        "Seamlessly scaled to 10k+ concurrent users",
+        "Automated billing and provisioning system"
+    ],
+    technologies: ["Next.js", "Stripe", "Supabase", "Prisma"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "SaaS Innovation",
+        leadText: "Turning your product vision into a scalable subscription business.",
+        paragraphs: [
+            "SaaS development requires a deep understanding of multi-tenancy, security, and scalability. We provide the expertise to build your product right from day one.",
+            "Our agile approach ensures you can get to market quickly and iterate based on real user feedback."
+        ]
+    }
+  },
+  {
+    id: "system-integration",
+    title: "System Integration",
+    category: "IT",
+    description: "Connecting disparate systems into a unified digital ecosystem.",
+    fullDescription: "We bridge the gap between your existing software tools, ensuring seamless data flow and communication across your entire organization.",
+    image: "/image/tech-case-study.png",
+    icon: "Network",
+    challenges: [
+      "Data silos across different platforms",
+      "Manual data duplication between systems",
+      "Lack of unified reporting"
+    ],
+    results: [
+        "Real-time data synchronization between CRM and ERP",
+        "Unified dashboard with data from 5+ sources",
+        "Eliminated 20+ hours of manual data entry per week"
+    ],
+    technologies: ["Zapier", "MuleSoft", "Custom APIs", "GraphQL"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Seamless Connectivity",
+        leadText: "Unifying your digital tools for better business visibility.",
+        paragraphs: [
+            "Your tools should work together, not against each other. We specialize in creating high-performance integrations that ensure your data is always where it needs to be.",
+            "Whether it's connecting legacy systems or modern cloud apps, we ensure a smooth and reliable data flow."
+        ]
+    }
+  },
+  {
+    id: "ui-ux-product-design",
+    title: "UI/UX Product Design",
+    category: "IT",
+    description: "User-centric design that balances aesthetics with functional excellence.",
+    fullDescription: "We create digital experiences that are not only beautiful but also intuitive, accessible, and conversion-focused.",
+    image: "/image/tech-case-study.png",
+    icon: "Palette",
+    challenges: [
+      "Low user engagement due to confusing interfaces",
+      "High drop-off rates in key user journeys",
+      "Lack of consistent design language"
+    ],
+    results: [
+        "25% increase in user retention through better UX",
+        "Reduced support tickets related to UI confusion by 40%",
+        "Created a comprehensive, scalable design system"
+    ],
+    technologies: ["Figma", "Adobe XD", "Prototyping", "User Research"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Product Design",
+        leadText: "Designing the interface of your business success.",
+        paragraphs: [
+            "Great design is invisible. It guides the user effortlessly toward their goal. We combine data-driven research with artistic intuition to create products that people love to use.",
+            "Our design process is collaborative and iterative, ensuring the final result exceeds expectations."
+        ]
+    }
+  },
+  {
+    id: "website-development-engineering",
+    title: "Website Development & Engineering",
+    category: "IT",
+    description: "Custom-engineered websites that serve as high-performance marketing engines.",
+    fullDescription: "We build modern, SEO-optimized, and ultra-fast websites that represent your brand and convert visitors into customers.",
+    image: "/image/tech-case-study.png",
+    icon: "Globe",
+    challenges: [
+      "Slow-loading websites affecting SEO rankings",
+      "Difficult-to-update content management systems",
+      "Outdated design not reflecting brand quality"
+    ],
+    results: [
+        "A+ performance on all Core Web Vitals",
+        "50% increase in organic search traffic",
+        "Easy-to-use headless CMS integration for marketing teams"
+    ],
+    technologies: ["Next.js", "Sanity CMS", "Framer Motion", "Tailwind CSS"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Web Engineering",
+        leadText: "Building your digital storefront for the modern web.",
+        paragraphs: [
+            "Your website is often the first impression you make. We ensure it's a great one by combining stunning design with cutting-edge engineering.",
+            "Using headless CMS and modern frameworks, we provide a website that is as easy to manage as it is performant."
+        ]
+    }
+  },
+  {
+    id: "performance-marketing",
+    title: "Performance Marketing",
+    category: "Marketing",
+    description: "Data-driven advertising focused on measurable ROI and growth.",
+    fullDescription: "We optimize every aspect of your digital ad spend to ensure you're getting the highest possible return and scaling your business profitably.",
+    image: "/image/media-case-study.png",
+    icon: "TrendingUp",
+    challenges: [
+      "High cost per acquisition and low lifetime value",
+      "Inaccurate conversion tracking and attribution",
+      "Difficulty scaling profitable campaigns"
+    ],
+    results: [
+        "3x Increase in ROAS within 3 months",
+        "Significant decrease in Customer Acquisition Cost (CAC)",
+        "Fully automated tracking and reporting dashboard"
+    ],
+    technologies: ["Google Ads", "Meta Ads", "Google Analytics 4", "GTM"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Performance Growth",
+        leadText: "Turning ad spend into predictable revenue.",
+        paragraphs: [
+            "Performance marketing is about finding the right audience with the right message at the right time. We use advanced data analysis to optimize your campaigns constantly.",
+            "Our focus is always on the bottom line: ROI. We don't just care about clicks; we care about conversions."
+        ]
+    }
+  },
+  {
+    id: "seo",
+    title: "Search Engine Optimization (SEO)",
+    category: "Marketing",
+    description: "Dominating search rankings to drive high-intent organic traffic.",
+    fullDescription: "Our comprehensive SEO strategy covers technical audits, content optimization, and authority building to ensure your brand stays on top of search results.",
+    image: "/image/media-case-study.png",
+    icon: "Search",
+    challenges: [
+      "Website not appearing for key industry search terms",
+      "Technical SEO issues blocking search crawlers",
+      "Low domain authority compared to competitors"
+    ],
+    results: [
+        "Ranked #1 for 50+ high-intent keywords",
+        "200% increase in monthly organic traffic",
+        "Resolved all technical SEO bottlenecks"
+    ],
+    technologies: ["SEMrush", "Ahrefs", "Google Search Console", "Screaming Frog"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Organic Visibility",
+        leadText: "Making your brand the first answer to your customers' questions.",
+        paragraphs: [
+            "SEO is a long-term investment that pays off in high-intent, sustainable traffic. We take a holistic approach, ensuring both your technical foundation and your content are optimized for success.",
+            "We focus on 'Quality over Quantity', targeting the search terms that drive real business value."
+        ]
+    }
+  },
+  {
+    id: "social-media-management",
+    title: "Social Media Management",
+    category: "Marketing",
+    description: "Building thriving digital communities through strategic content and engagement.",
+    fullDescription: "We manage your brand's presence across all social platforms, creating content that resonates and engaging with your audience to build lasting trust.",
+    image: "/image/media-case-study.png",
+    icon: "Share2",
+    challenges: [
+      "Inconsistent posting and branding across platforms",
+      "Low engagement and follower growth",
+      "Lack of original, high-quality content"
+    ],
+    results: [
+        "4x Increase in social media engagement rate",
+        "Established a consistent, premium brand voice",
+        "Successfully managed and grew communities across 4 platforms"
+    ],
+    technologies: ["Later", "Sprout Social", "Canva", "CapCut"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Social Engagement",
+        leadText: "Building real connections in a digital world.",
+        paragraphs: [
+            "Social media is where your brand comes to life. We help you tell your story through compelling visuals and engaging copy that sparks conversation.",
+            "Our goal is to build a community around your brand, not just a following."
+        ]
+    }
+  },
+  {
+    id: "paid-advertising",
+    title: "Paid Advertising (Meta, Google, LinkedIn)",
+    category: "Marketing",
+    description: "Multi-channel paid campaigns designed for maximum reach and conversion.",
+    fullDescription: "We craft and manage high-impact advertising campaigns across major digital platforms, ensuring your brand message reaches the right audience at the right time.",
+    image: "/image/media-case-study.png",
+    icon: "Megaphone",
+    challenges: [
+      "Low ad relevance scores leading to high costs",
+      "Ineffective creative and copy failing to engage",
+      "Complex cross-channel attribution challenges"
+    ],
+    results: [
+        "2.5x Increase in conversion rate across all channels",
+        "Significant reduction in CPC (Cost Per Click)",
+        "Established a scalable, multi-channel ad strategy"
+    ],
+    technologies: ["Meta Business Suite", "Google Ads Editor", "LinkedIn Campaign Manager"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Omnichannel Advertising",
+        leadText: "Powering your brand with strategic digital placement.",
+        paragraphs: [
+            "Digital advertising is more competitive than ever. We help you cut through the noise with data-driven strategy and compelling creative that drives real results.",
+            "Our team monitors your campaigns daily, making real-time adjustments to maximize your budget's effectiveness."
+        ]
+    }
+  },
+  {
+    id: "brand-strategy-positioning",
+    title: "Brand Strategy & Positioning",
+    category: "Marketing",
+    description: "Defining your brand's unique voice and place in the market.",
+    fullDescription: "We help you discover and articulate your brand's core values, mission, and unique selling proposition, ensuring a consistent and powerful presence.",
+    image: "/image/brand-case-study.png",
+    icon: "Target",
+    challenges: [
+      "Brand identity not resonating with target audience",
+      "Lack of clear differentiation from competitors",
+      "Inconsistent brand messaging across touchpoints"
+    ],
+    results: [
+        "Developed a comprehensive brand book and voice guidelines",
+        "Increased brand sentiment and loyalty scores by 35%",
+        "Successfully repositioned brand for a more premium market"
+    ],
+    technologies: ["Market Analysis", "Brand Audits", "Consumer Psychology"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Strategic Identity",
+        leadText: "Creating brands that stand for something and stand out.",
+        paragraphs: [
+            "Your brand is more than just a logo. It's the emotional connection you build with your customers. We help you define that connection and express it consistently.",
+            "Through deep research and creative workshops, we build a strategic foundation that guides everything your brand does."
+        ]
+    }
+  },
+  {
+    id: "content-marketing",
+    title: "Content Marketing",
+    category: "Marketing",
+    description: "Driving growth through valuable, relevant, and consistent storytelling.",
+    fullDescription: "We create and distribute high-quality content that attracts, informs, and engages your target audience, building long-term brand authority.",
+    image: "/image/media-case-study.png",
+    icon: "FileText",
+    challenges: [
+      "Low engagement on existing content assets",
+      "Lack of a cohesive content strategy and calendar",
+      "High production costs with low measurable ROI"
+    ],
+    results: [
+        "3x Increase in monthly blog traffic and engagement",
+        "Developed a suite of high-converting lead magnets",
+        "Established the brand as a thought leader in its industry"
+    ],
+    technologies: ["WordPress", "Semrush", "Canva", "Trello"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Content Excellence",
+        leadText: "Telling your brand story in a way that moves people.",
+        paragraphs: [
+            "In a world of information overload, quality content is the only way to get noticed. We help you create content that provides real value to your audience.",
+            "From blog posts to whitepapers and videos, we ensure every piece of content serves a strategic purpose in your marketing funnel."
+        ]
+    }
+  },
+  {
+    id: "email-marketing-funnel-automation",
+    title: "Email Marketing & Funnel Automation",
+    category: "Marketing",
+    description: "Nurturing leads and driving repeat business through automated funnels.",
+    fullDescription: "We design and implement automated email sequences and marketing funnels that guide prospects from initial awareness to loyal customers.",
+    image: "/image/media-case-study.png",
+    icon: "Mail",
+    challenges: [
+      "Low email open and click-through rates",
+      "Manual and inefficient lead nurturing processes",
+      "High drop-off rates at intermediate funnel stages"
+    ],
+    results: [
+        "40% increase in email-driven revenue",
+        "Fully automated lead qualification and nurturing",
+        "Significantly improved customer lifetime value (LTV)"
+    ],
+    technologies: ["Klaviyo", "Mailchimp", "ActiveCampaign", "Typeform"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Automated Nurturing",
+        leadText: "Building relationships that scale with your business.",
+        paragraphs: [
+            "Email is still the most effective channel for direct communication. We help you use it strategically through personalization and automation.",
+            "Our funnels are designed to provide value at every step, gradually building trust and driving conversions without manual effort."
+        ]
+    }
+  },
+  {
+    id: "conversion-rate-optimization",
+    title: "Conversion Rate Optimization",
+    category: "Marketing",
+    description: "Maximizing the value of your existing traffic through data-driven UX.",
+    fullDescription: "We use A/B testing and user research to identify and remove friction in your conversion funnels, ensuring more visitors become customers.",
+    image: "/image/media-case-study.png",
+    icon: "MousePointerClick",
+    challenges: [
+      "High traffic but low conversion rates on key pages",
+      "Confusing user journeys causing high checkout abandonment",
+      "Lack of data-driven insights on user behavior"
+    ],
+    results: [
+        "25% average lift in conversion rates across key funnels",
+        "Significantly reduced cart abandonment rate",
+        "Established a continuous testing and optimization culture"
+    ],
+    technologies: ["Hotjar", "Google Optimize", "Optimizely", "VWO"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Optimization Science",
+        leadText: "Turning more of your visitors into your best customers.",
+        paragraphs: [
+            "Getting traffic is only half the battle. We help you win the other half by ensuring your website is an optimized conversion machine.",
+            "We use rigorous data analysis and A/B testing to prove what works, eliminating guesswork and driving measurable growth."
+        ]
+    }
+  },
+  {
+    id: "lead-generation-campaigns",
+    title: "Lead Generation Campaigns",
+    category: "Marketing",
+    description: "High-intent lead acquisition strategies for B2B and service businesses.",
+    fullDescription: "We design and execute campaigns specifically targeted at capturing high-quality leads that are ready for your sales team.",
+    image: "/image/media-case-study.png",
+    icon: "Users",
+    challenges: [
+      "Low lead quality causing wasted sales effort",
+      "High cost per lead (CPL) compared to industry benchmarks",
+      "Poorly optimized lead capture and follow-up sequences"
+    ],
+    results: [
+        "50% increase in Sales Qualified Leads (SQLs)",
+        "30% reduction in average Cost Per Lead",
+        "Implemented a seamless lead-to-sales handoff process"
+    ],
+    technologies: ["LinkedIn Lead Gen Forms", "Instapage", "Unbounce", "Salesforce"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Growth Engine",
+        leadText: "Filling your sales pipeline with high-quality opportunities.",
+        paragraphs: [
+            "Lead generation is the lifeblood of B2B success. We focus on quality over quantity, ensuring your sales team spends their time on leads that actually convert.",
+            "Our multi-channel approach ensures you're reaching decision-makers on the platforms where they are most engaged."
+        ]
+    }
+  },
+  {
+    id: "analytics-growth-strategy",
+    title: "Analytics & Data-Driven Growth Strategy",
+    category: "Marketing",
+    description: "Uncovering actionable insights to guide your entire business growth.",
+    fullDescription: "We build robust analytics foundations and use data to identify your best growth opportunities, from product-market fit to channel expansion.",
+    image: "/image/media-case-study.png",
+    icon: "BarChart",
+    challenges: [
+      "Lack of visibility into which marketing channels drive ROI",
+      "Inaccurate or fragmented data across different platforms",
+      "Difficulty identifying next-best-step for business growth"
+    ],
+    results: [
+        "Fully unified marketing and sales data dashboard",
+        "Identified and scaled 2 new high-growth channels",
+        "Data-driven product roadmap based on user behavior analysis"
+    ],
+    technologies: ["Google Analytics 4", "Looker Studio", "BigQuery", "Mixpanel"],
+    aboutSection: {
+        titlePrefix: "About",
+        titleHighlight: "Data Clarity",
+        leadText: "Making better business decisions with actionable insights.",
+        paragraphs: [
+            "Data without insights is just noise. We provide the clarity you need to see exactly what's working and what's not, allowing you to invest with confidence.",
+            "Our growth strategies are rooted in data, not opinions, ensuring every move you make is backed by evidence."
+        ]
+    }
+  },
 ];
