@@ -28,9 +28,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Social Pulse Studios | Digital Marketing & Creative Agency",
+  title: "Social Pulse Studios | Software Development & Creative Agency",
   description:
-    "Social Pulse Studios is a premier digital agency specializing in branding, web design, and growth marketing strategies that drive results.",
+    "Social Pulse Studios is a premier Software Development and digital agency specializing in End-to-end development, custom software, entripise development, app development, branding, web design, and growth marketing strategies that drive results.",
 };
 
 export default function RootLayout({
