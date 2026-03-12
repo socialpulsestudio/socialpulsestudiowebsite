@@ -23,7 +23,7 @@ const testimonials = [
 export default function AboutTestimonials() {
   return (
     <section 
-      className="py-20 lg:py-32"
+      className="py-20 "
       style={{
         backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
         backgroundSize: "30px 30px",

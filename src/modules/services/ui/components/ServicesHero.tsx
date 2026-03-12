@@ -2,7 +2,7 @@ import BookCallButton from "@/components/ui/BookCallButton";
 
 export default function ServicesHero() {
   return (
-    <section className="relative pt-32 pb-20 overflow-hidden">
+    <section className="relative pt-20 md:pt-30 pb-10 overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-5xl mx-auto space-y-6">
           <h1 className="font-montserrat font-bold text-4xl md:text-5xl lg:text-6xl text-gray-900 leading-tight tracking-tight">

@@ -4,7 +4,7 @@ import { SectionSubheading } from "@/components/ui/SectionSubheading";
 
 export default function AboutStory() {
   return (
-    <section className="py-20 lg:py-32 bg-white overflow-hidden">
+    <section className="py-20  bg-white overflow-hidden">
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Content Side */}

@@ -23,7 +23,7 @@ const ServicesPageView = () => {
         <ServicesHero />
         <WhyChooseUs />
         <ServicesDetailed />
-        <ServiceProcess />
+        {/* <ServiceProcess /> */}
         <ServicesFAQ />
         <ServicesCTA />
       </div>

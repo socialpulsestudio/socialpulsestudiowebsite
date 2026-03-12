@@ -46,7 +46,7 @@ const footerData = [
       { name: "About Us", href: "/about" },
       { name: "Case Studies", href: "/casestudies" },
       { name: "Contact Us", href: "/contact" },
-      { name: "Careers", href: "/contact" },
+      // { name: "Careers", href: "/contact" },
     ],
   },
 ];
