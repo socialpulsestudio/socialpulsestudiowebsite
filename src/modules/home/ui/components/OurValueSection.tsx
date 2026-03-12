@@ -28,7 +28,7 @@ const OurValueSection = () => {
 
         <h2 className="mt-4 text-3xl md:4xl lg:text-[40px] font-bold font-montserrat text-[#1A1A1A] leading-[0.9] tracking-tighter mb-6">
           Our dedicated team of creative minds and{" "}
-          <span className="bg-linear-to-r from-orange-300 via-pink-400 to-purple-500 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
             strategic thinkers.
           </span>
         </h2>
@@ -72,7 +72,7 @@ const OurValueSection = () => {
         {/* CTA Button */}
         <button 
           onClick={() => setShowMore(!showMore)}
-          className="px-10 py-4 rounded-full font-montserrat font-bold text-white text-sm bg-linear-to-r from-orange-300 via-pink-400 to-purple-500 transition-all hover:scale-105 hover:shadow-lg active:scale-95"
+          className="px-10 py-4 rounded-full font-montserrat font-bold text-white text-sm bg-gradient-to-r from-blue-500 via-indigo-500 to-blue-700 transition-all hover:scale-105 hover:shadow-lg active:scale-95"
         >
           {showMore ? "Show less" : "Discover more"}
         </button>
@@ -99,7 +99,7 @@ const SkillBar = ({ skill, index, isNew = false }: { skill: any, index: number, 
         viewport={{ once: true }}
         // Keep the delay logic so new bars animate in sequence
         transition={{ duration: 1.5, ease: "easeOut", delay: isNew ? 0.1 : index * 0.2 }}
-        className="h-full bg-linear-to-r from-orange-300 via-pink-400 to-purple-500"
+        className="h-full bg-gradient-to-r from-blue-500 via-indigo-500 to-blue-700"
       />
     </div>
   </div>

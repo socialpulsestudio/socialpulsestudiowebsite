@@ -9,10 +9,10 @@ import { SectionSubheading } from "@/components/ui/SectionSubheading";
 const services = [
   "Product Engineering", // Shortened from Software & Product Engineering
   "Web & Mobile Apps",
-  "AI & Automation",     // Also trimmed "Platforms" for consistency
+  "AI & Automation", // Also trimmed "Platforms" for consistency
   "SEO & Organic Growth",
-  "Paid Marketing",       // Trimmed "＆ Campaigns"
-  "Brand & Creative",     // Trimmed "Strategy"
+  "Paid Marketing", // Trimmed "＆ Campaigns"
+  "Brand & Creative", // Trimmed "Strategy"
 ];
 
 export function AboutView() {
@@ -77,8 +77,9 @@ export function AboutView() {
                 That Stand Out in a Crowded World.
               </h2> */}
               <h2 className="font-montserrat text-3xl md:text-4xl lg:text-[40px] font-bold mt-4 text-gray-900 leading-tight tracking-tighter">
-                <span className="bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 bg-clip-text text-transparent">
-                  We Build
+                <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
+                  {" "}
+                  We Build{" "}
                 </span>{" "}
                 Digital Experiences & Business Growth.
               </h2>
@@ -93,9 +94,10 @@ export function AboutView() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-3">
               {services.map((item, i) => (
                 <div key={i} className="flex items-center gap-2 group">
-                  <CheckCircle2 className="w-4 h-4 text-indigo-600 flex-shrink-0 group-hover:scale-110 transition-transform" />
+                  <CheckCircle2 className="w-4 h-4 text-[#6164F0] flex-shrink-0 group-hover:scale-110 transition-transform" />
+
                   {/* CHANGED: Smaller text size for list */}
-                  <span className="font-inter text-gray-700 text-base font-bold tracking-tight leading-snug group-hover:text-indigo-600 transition-colors">
+                  <span className="font-inter text-gray-700 text-base font-bold tracking-tight leading-snug group-hover:text-[#6164F0] transition-colors">
                     {item}
                   </span>
                 </div>

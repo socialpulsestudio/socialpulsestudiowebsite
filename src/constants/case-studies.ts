@@ -86,6 +86,7 @@ export interface CaseStudy {
     videoUrl?: string;
   }[];
 }
+import { Palette, Code, Megaphone, LineChart } from "lucide-react";
 
 export const caseStudies: CaseStudy[] = [
   {

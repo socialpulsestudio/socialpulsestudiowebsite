@@ -36,8 +36,8 @@ const ServiceView = () => {
               key={category.name}
               onClick={() => setSelectedCategory(category.name)}
               className={`inline-flex items-center gap-2 px-6 py-3 rounded-xl border transition-all duration-300 transform active:scale-95 ${
-                isActive
-                  ? " text-white bg-gradient-image"
+               isActive
+  ? "text-white bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5]"
                   : "bg-white/50 backdrop-blur-sm border-gray-200 text-gray-700 hover:bg-gray-50 hover:border-gray-300"
               }`}
             >

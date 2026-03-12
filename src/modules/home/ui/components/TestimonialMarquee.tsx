@@ -16,12 +16,10 @@ interface TestimonialMarqueeProps {
 }
 
 const defaultTestimonials: Testimonial[] = [
-  { name: "Emily Carter", role: "Founder of Blossom", content: "Working with this design team has been a game-changer for our brand. Their creative vision is unmatched.", avatar: "https://i.pravatar.cc/150?u=emily" },
-  { name: "Sarah Thompson", role: "CEO of GreenLeaf", content: "The attention to detail and ability to capture our essence perfectly was incredible.", avatar: "https://i.pravatar.cc/150?u=sarah", videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-abstract-flowing-teal-and-blue-9118-large.mp4" },
-  { name: "Alex Kim", role: "COO of Urban Ventures", content: "The motion designs brought our promotional videos to life. Highly recommended for any scaling startup.", avatar: "https://i.pravatar.cc/150?u=alex" },
-  { name: "Rachel Adams", role: "Head of UX at Bright", content: "Our user satisfaction scores increased significantly after the redesign. They truly understand usability.", avatar: "https://i.pravatar.cc/150?u=rachel" },
-  { name: "Michael Lee", role: "Director at Apex", content: "Unique flair and striking brand identity. They transformed our ideas into something cohesive.", avatar: "https://i.pravatar.cc/150?u=michael", videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-background-1610-large.mp4" },
-  { name: "David Reynolds", role: "Marketing Director", content: "The custom illustrations added a unique flair to our marketing materials. Exceptional quality.", avatar: "https://i.pravatar.cc/150?u=david" },
+  { name: "Jayesh garg", role: "Founder of Margdarshan", content: "Working with this team has been a game-changer for our brand. Their creative vision and solution driven development is unmatched.", avatar: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773272510/avatar_rcujsy.png" },
+  { name: "Manish", role: "Founder of GatePlus", content: "The attention to detail and ability to capture our requirement and converting it to technlogy and integrating with existing solution was incredible.", avatar: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773272510/avatar_rcujsy.png", videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-abstract-flowing-teal-and-blue-9118-large.mp4" },
+  { name: "Arun Kumar Sharma", role: "Utsav Head", content: "Unique flair and striking brand identity. They transformed our ideas into something cohesive.", avatar: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773272510/avatar_rcujsy.png", videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-background-1610-large.mp4" },
+  { name: "Hariom Singh", role: "CEO of Ping-Me app", content: "The custom code development added a unique flair to our chat app. Exceptional quality.", avatar: "https://res.cloudinary.com/dtcuucq3i/image/upload/v1773272510/avatar_rcujsy.png" },
 ];
 
 const enforceMinItems = (items: Testimonial[], min: number) => {
@@ -52,11 +50,11 @@ const TestimonialMarquee = ({ testimonials }: TestimonialMarqueeProps) => {
         )}
 
         {/* Row 2: Left to Right (Positive velocity) */}
-        {row2.length > 0 && (
+        {/* {row2.length > 0 && (
           <MarqueeRow baseVelocity={40}>
             {row2.map((t, i) => <TestimonialCard key={`row2-${i}`} {...t} />)}
           </MarqueeRow>
-        )}
+        )} */}
       </div>
     </section>
   );

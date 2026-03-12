@@ -124,8 +124,8 @@ interface AuroraProps {
 export default function Aurora(props: AuroraProps) {
   const { 
     colorStops = ["#FFB37C", "#FF8CC6", "#5227FF"], 
-    amplitude = 1.0, 
-    blend = 0.5 
+    amplitude = 1,
+    blend =0.1
   } = props;
   
   const propsRef = useRef<AuroraProps>(props);
@@ -218,7 +218,7 @@ export default function Aurora(props: AuroraProps) {
       }
       gl.getExtension('WEBGL_lose_context')?.loseContext();
     };
-  }, [amplitude]);
+  }, [amplitude, blend, colorStops]);
 
   return <div ref={ctnDom} className="w-full h-full absolute inset-0 -z-10" />;
 }

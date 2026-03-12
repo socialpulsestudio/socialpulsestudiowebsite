@@ -31,16 +31,14 @@ const LogosSection = () => {
 
   return (
     <section
-      className="relative py-10 px-5 overflow-hidden bg-cover bg-top bg-no-repeat mt-4 md:mt-8"
+      className="relative py-10 px-5 overflow-hidden bg-cover bg-bottom bg-no-repeat mt-4 md:mt-8"
       style={{ backgroundImage: "url('/image/logo-bg.png')" }}
     >
       <div className="max-w-7xl mx-auto">
         {/* Heading */}
         <h2 className="font-montserrat max-w-4xl mx-auto text-3xl md:text-4xl lg:text-[40px] font-bold text-center mb-12 md:mb-16 text-gray-900 leading-tight tracking-tighter">
           Join over{" "}
-          <span className="bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 bg-clip-text text-transparent">
-            300,000+
-          </span>{" "}
+          <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent"> 300,000+ </span>{" "}
           businesses to create unique brand designs.
         </h2>
 

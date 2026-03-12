@@ -79,7 +79,7 @@ const WhyChooseSectionV2 = () => {
           <SectionSubheading text="WHY CHOOSE US" />
           <h2 className="font-montserrat mt-4 max-w-3xl mx-auto text-3xl md:text-4xl lg:text-[40px] font-bold text-center mb-12 md:mb-16 text-gray-900 leading-tight">
             Building Brands That{" "}
-            <span className="bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
               Stand Out
             </span>{" "}
             in a Crowded World.
@@ -87,34 +87,7 @@ const WhyChooseSectionV2 = () => {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {cards.map((card, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              viewport={{ once: true }}
-              className="bg-white p-6 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center gap-5 transition-all hover:shadow-[0_20px_40px_rgba(0,0,0,0.08)] group"
-            >
-              {/* Icon Container */}
-              <div className="w-12 h-12 bg-gradient-image rounded-xl flex items-center justify-center text-white shadow-lg">
-                <card.icon size={24} strokeWidth={1.5} />
-              </div>
-
-              {/* Text Content */}
-              <div className="space-y-2 text-center">
-                <h3 className="text-xl font-bold text-gray-900 tracking-tight">
-                  {card.title}
-                </h3>
-                <p className="text-gray-800 leading-[1.1] text-md ">
-                  {card.description}
-                </p>
-              </div>
-
-              {/* Button */}
-              {/* <button className="mt-2 px-6 py-2 rounded-full bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 text-white font-semibold text-xs transition-transform hover:scale-105 active:scale-95 shadow-md">
-                Learn more
-              </button> */}
-            </motion.div>
+            <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: index * 0.1 }} viewport={{ once: true }} className="bg-white p-6 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center gap-5 transition-all hover:shadow-[0_20px_40px_rgba(0,0,0,0.08)] group" > {/* Icon Container */} <div className="w-12 h-12 bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] rounded-xl flex items-center justify-center text-white shadow-lg"> <card.icon size={24} strokeWidth={1.5} /> </div> {/* Text Content */} <div className="space-y-2 text-center"> <h3 className="text-xl font-bold text-gray-900 tracking-tight"> {card.title} </h3> <p className="text-gray-800 leading-[1.1] text-md"> {card.description} </p> </div> {/* Button */} {/* <button className="mt-2 px-6 py-2 rounded-full bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white font-semibold text-xs transition-transform hover:scale-105 active:scale-95 shadow-md"> Learn more </button> */} </motion.div>
           ))}
         </div>
       </div>

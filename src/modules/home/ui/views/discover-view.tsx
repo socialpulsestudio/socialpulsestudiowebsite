@@ -37,7 +37,7 @@ export function DiscoverView() {
 
               <h2 className="font-montserrat text-3xl md:text-4xl lg:text-[40px] font-bold mt-4 text-gray-900 leading-tight tracking-tighter">
                 Your Journey to Brand Excellence{" "}
-                <span className="bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
                   Starts Here.
                 </span>{" "}
               </h2>
@@ -52,7 +52,7 @@ export function DiscoverView() {
             <div className="flex items-center gap-4">
               <a
                 href="/services"
-                className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-image text-white font-montserrat font-semibold rounded-full hover:shadow-lg transition-all duration-300 hover:scale-105"
+                className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white font-montserrat font-semibold rounded-full hover:shadow-lg transition-all duration-300 hover:scale-105"
               >
                 Discover more
               </a>

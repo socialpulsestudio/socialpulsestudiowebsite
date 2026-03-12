@@ -70,7 +70,7 @@ export function CTAStats() {
           >
             <h2 className="mb-4 font-montserrat text-3xl md:text-3xl lg:text-[40px] font-bold text-gray-100 leading-[1.1] tracking-tight">
               Let's Create Something Extraordinary for{" "}
-              <span className="bg-linear-to-r from-orange-300 via-pink-300 to-blue-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
                 Your Brand.
               </span>
             </h2>
@@ -88,15 +88,9 @@ export function CTAStats() {
       {/* --- BOTTOM PART: STATS BAR --- */}
       <div className="w-full py-12 relative z-20 overflow-hidden">
         {/* Background Image */}
-        <div className="absolute inset-0 z-0">
-          <Image
-            src="/image/bg-image.png"
-            alt="Background gradient"
-            fill
-            className="object-cover"
-          />
-        </div>
-
+      
+{/* Background Gradient */}
+<div className="absolute inset-0 z-0 bg-[linear-gradient(120deg,#3B82F6,#6366F1,#4F46E5,#1E3A8A)]"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-white/20">
             {stats.map((stat, i) => (

@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
+import Link from "next/link";
 import { 
   Menu, X, ChevronRight, ChevronDown, 
   Code, Layers, Layout, Smartphone, Database, 
@@ -86,27 +87,27 @@ const Navbar = () => {
         isScrolled ? "py-4 bg-white/90 backdrop-blur-md shadow-sm" : "py-6 bg-transparent"
       }`}>
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <Image src="/logos/logo.png" alt="Logo" width={150} height={50} className="h-10 w-auto" />
+          <Link href="/"><Image src="/logos/logo.png" alt="Logo" width={150} height={50} className="h-10 w-auto" /></Link>
 
           {/* Desktop Links */}
           
           <div className="hidden md:flex items-center gap-10">
-          <a
+          <Link
               href="/"
               className={`font-semibold text-neutral-800 hover:text-indigo-600 transition-colors ${
-                isScrolled ? "text-[15px]" : "text-[18px]"
+                isScrolled ? "text-[18px]" : "text-[18px]"
               }`}
             >
               Home
-            </a>
-            <a
+            </Link>
+            <Link
               href="/about"
               className={`font-semibold text-neutral-800 hover:text-indigo-600 transition-colors ${
-                isScrolled ? "text-[15px]" : "text-[18px]"
+                isScrolled ? "text-[18px]" : "text-[18px]"
               }`}
             >
               About
-            </a>
+            </Link>
             
             {/* Mega Menu Dropdown */}
             <div 
@@ -116,7 +117,7 @@ const Navbar = () => {
             >
               <button
                 className={`flex items-center gap-1 font-semibold text-neutral-800 hover:text-indigo-600 transition-colors ${
-                  isScrolled ? "text-[15px]" : "text-[18px]"
+                  isScrolled ? "text-[18px]" : "text-[18px]"
                 }`}
               >
                 Offerings <ChevronDown size={16} className={`transition-transform duration-200 ${isOfferingsOpen ? "rotate-180" : ""}`} />
@@ -164,7 +165,7 @@ const Navbar = () => {
                           {allServices
                             .filter(s => s.category === activeTab)
                             .map((service, i) => (
-                              <a 
+                              <Link 
                                 key={i} 
                                 href="#" 
                                 className="text-[15px] md:text-[16px] text-neutral-700 hover:text-indigo-600 transition-colors flex items-center gap-2 group"
@@ -173,7 +174,7 @@ const Navbar = () => {
                                   <service.icon size={14} />
                                 </span>
                                 <span className="truncate">{service.title}</span>
-                              </a>
+                              </Link>
                           ))}
                         </div>
                       </div>
@@ -184,22 +185,22 @@ const Navbar = () => {
               </AnimatePresence>
             </div>
             
-            <a
+            <Link
               href="/services"
               className={`font-semibold text-neutral-800 hover:text-indigo-600 transition-colors ${
-                isScrolled ? "text-[15px]" : "text-[18px]"
+                isScrolled ? "text-[18px]" : "text-[18px]"
               }`}
             >
               Services
-            </a>
-            <a
+            </Link>
+            <Link
               href="/contact"
               className={`font-semibold text-neutral-800 hover:text-indigo-600 transition-colors ${
                 isScrolled ? "text-[15px]" : "text-[18px]"
               }`}
             >
               Contact
-            </a>
+            </Link>
           </div>
 
           <div className="hidden md:block">
@@ -224,7 +225,7 @@ const Navbar = () => {
             className="fixed inset-0 top-[70px] bg-white z-[40] flex flex-col p-6 overflow-y-auto border-t border-neutral-100 shadow-xl"
           >
             <div className="flex flex-col gap-2">
-              <a href="/about" className="text-xl font-semibold py-4 border-b border-neutral-100">About</a>
+              <Link href="/about" className="text-xl font-semibold py-4 border-b border-neutral-100">About</Link>
               
               {/* Offerings Mobile Accordion */}
               <div className="border-b border-neutral-100">
@@ -274,10 +275,10 @@ const Navbar = () => {
                                     {allServices
                                       .filter(s => s.category === cat.id)
                                       .map((service, i) => (
-                                        <a key={i} href="#" className="flex items-center gap-2 text-neutral-600 text-[15px] hover:text-indigo-600">
+                                        <Link key={i} href="#" className="flex items-center gap-2 text-neutral-600 text-[15px] hover:text-indigo-600">
                                           <service.icon size={14} className="opacity-50 shrink-0" />
                                           {service.title}
-                                        </a>
+                                        </Link>
                                     ))}
                                   </div>
                                 </motion.div>
@@ -291,8 +292,8 @@ const Navbar = () => {
                 </AnimatePresence>
               </div>
 
-              <a href="/services" className="text-xl font-semibold py-4 border-b border-neutral-100">Services</a>
-              <a href="/contact" className="text-xl font-semibold py-4 border-b border-neutral-100">Contact</a>
+              <Link href="/services" className="text-xl font-semibold py-4 border-b border-neutral-100">Services</Link>
+              <Link href="/contact" className="text-xl font-semibold py-4 border-b border-neutral-100">Contact</Link>
             </div>
 
             <div className="mt-8 mb-10">

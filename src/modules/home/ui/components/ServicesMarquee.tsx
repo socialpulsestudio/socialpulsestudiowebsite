@@ -97,14 +97,14 @@ interface ServiceCardProps {
   title: string;
   description: string;
   icon: any;
-  onClick: () => void;
+  // onClick: () => void;
 }
 
 const ServiceCard = React.memo(
-  ({ title, description, icon: Icon, onClick }: ServiceCardProps) => {
+  ({ title, description, icon: Icon }: ServiceCardProps) => {
     return (
       <motion.div
-        onClick={onClick}
+        // onClick={onClick}
         whileTap={{ scale: 0.98 }}
         className="group relative w-full overflow-hidden rounded-lg border border-gray-200/50 backdrop-blur-sm cursor-pointer"
       >
@@ -327,7 +327,7 @@ const ServicesMarquee = ({ selectedCategory }: ServicesMarqueeProps) => {
               <ServiceCard
                 key={`left-${selectedCategory}-${idx}`}
                 {...service}
-                onClick={() => setSelectedService(service)}
+                // onClick={() => setSelectedService(service)}
               />
             ))}
           </MarqueeColumn>
@@ -339,7 +339,7 @@ const ServicesMarquee = ({ selectedCategory }: ServicesMarqueeProps) => {
                 <ServiceCard
                   key={`right-${selectedCategory}-${idx}`}
                   {...service}
-                  onClick={() => setSelectedService(service)}
+                  // onClick={() => setSelectedService(service)}
                 />
               ))}
             </MarqueeColumn>
