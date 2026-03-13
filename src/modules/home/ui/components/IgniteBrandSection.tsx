@@ -21,7 +21,7 @@ const iconMap: { [key: string]: any } = {
   Search: Search,
 };
 
-const services: ServiceCard[] = caseStudies.map((cs) => ({
+const services: ServiceCard[] = caseStudies.slice(0, 4).map((cs) => ({
   id: cs.id,
   title: cs.title,
   description: cs.description,
