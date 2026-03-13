@@ -3,7 +3,7 @@ import BookCallButton from "@/components/ui/BookCallButton";
 export default function AboutCTA() {
   return (
     <section 
-      className="relative py-20 lg:py-32 overflow-hidden bg-cover bg-center bg-no-repeat"
+      className="relative py-20 overflow-hidden bg-cover bg-center bg-no-repeat"
       style={{ backgroundImage: "url('/image/logo-bg.png')" }}
     >
       <div className="container relative z-10 mx-auto px-4 max-w-5xl text-center">

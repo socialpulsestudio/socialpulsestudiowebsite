@@ -1,7 +1,7 @@
 "use client";
 
-import { ArrowUpRight } from "lucide-react";
-import Link from "next/link"; // Assuming Next.js, otherwise use <a>
+import { ArrowUpRight, Sparkles, Cpu, Megaphone, Search } from "lucide-react";
+import Link from "next/link";
 
 import { caseStudies } from "@/constants/case-studies";
 
@@ -11,14 +11,23 @@ interface ServiceCard {
   description: string;
   href: string;
   image: string;
+  icon: string;
 }
 
-const services: ServiceCard[] = caseStudies.map((cs) => ({
+const iconMap: { [key: string]: any } = {
+  Sparkles: Sparkles,
+  Cpu: Cpu,
+  Megaphone: Megaphone,
+  Search: Search,
+};
+
+const services: ServiceCard[] = caseStudies.slice(0, 4).map((cs) => ({
   id: cs.id,
   title: cs.title,
   description: cs.description,
   href: `/casestudies/${cs.id}`,
   image: cs.image,
+  icon: cs.icon,
 }));
 
 const IgniteBrandSection = () => {
@@ -46,6 +55,17 @@ const IgniteBrandSection = () => {
               href={service.href}
               className="group relative p-8 rounded-xl border border-gray-100 bg-white text-gray-900 transition-all duration-500 ease-out shadow-sm hover:-translate-y-3 flex flex-col min-h-[320px] overflow-hidden hover:text-white"
             >
+              <div className="w-full h-full absolute inset-0 z-0 opacity-100 group-hover:opacity-0 transition-opacity duration-500 flex items-center justify-center">
+                {service.icon && iconMap[service.icon] ? (
+                  (() => {
+                    const DynamicIcon = iconMap[service.icon];
+                    return <DynamicIcon className="w-45 h-45 text-black/10" />;
+                  })()
+                ) : (
+                  <ArrowUpRight className="w-45 h-45 text-black/10" />
+                )}
+              </div>
+
               {/* Image Background Overlay */}
               <div
                 className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10"

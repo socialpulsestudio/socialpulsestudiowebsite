@@ -10,7 +10,7 @@ export default function ServicesCTA() {
       <div className="container relative z-10 mx-auto px-4 max-w-5xl text-center">
         <SectionSubheading
           text="Get Started"
-          className="hidden lg:block mb-8 text-indigo-600"
+          className="hidden lg:block mb-8 bg-linear-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent"
           animated
         />
         <h2 className="font-montserrat text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">

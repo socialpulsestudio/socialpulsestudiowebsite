@@ -40,7 +40,12 @@ export default function ServicesFAQ() {
   };
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-white"
+    style={{
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    >
       <div className="container mx-auto px-4 max-w-4xl">
         <div className="text-center mb-16">
           <SectionSubheading text="FAQ" animated />
@@ -63,7 +68,7 @@ export default function ServicesFAQ() {
                   {faq.question}
                 </span>
                 <span
-                  className={`p-2 rounded-full ${openIndex === idx ? "bg-indigo-100 text-indigo-600" : "bg-gray-100 text-gray-500"} transition-colors`}
+                  className={`p-2 rounded-full ${openIndex === idx ? "bg-linear-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white" : "bg-gray-100 text-gray-500"} transition-colors`}
                 >
                   {openIndex === idx ? <Minus size={20} /> : <Plus size={20} />}
                 </span>

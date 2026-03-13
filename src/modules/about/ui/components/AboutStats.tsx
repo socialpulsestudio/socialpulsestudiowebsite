@@ -11,7 +11,8 @@ const stats = [
 
 export default function AboutStats() {
   return (
-    <section 
+    <section
+     
       className="py-20"
       style={{
         backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,

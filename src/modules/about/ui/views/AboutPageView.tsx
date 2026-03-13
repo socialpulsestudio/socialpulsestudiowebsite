@@ -2,6 +2,7 @@ import React from "react";
 import AboutHero from "../components/AboutHero";
 import AboutStats from "../components/AboutStats";
 import AboutStory from "../components/AboutStory";
+import MissionVision from "../components/MissionVision";
 import ServicesOverview from "../components/ServicesOverview";
 import OurProcess from "../components/OurProcess";
 import AboutTestimonials from "../components/AboutTestimonials";
@@ -14,7 +15,7 @@ const AboutPageView = () => {
       {/* Background Gradient Layer */}
       <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
         <Aurora
-          colorStops={["#FFB37C", "#FF8CC6", "#5227FF"]} // Orange -> Pink -> Blue
+          colorStops={["#3B82F6", "#6366F1", "#4F46E5"]} 
           speed={0.5}
         />
       </div>
@@ -32,6 +33,7 @@ const AboutPageView = () => {
         <AboutHero />
         <AboutStats />
         <AboutStory />
+        <MissionVision />
         <ServicesOverview />
         <OurProcess />
         <AboutTestimonials />

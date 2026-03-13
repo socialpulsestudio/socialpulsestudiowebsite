@@ -31,7 +31,7 @@ const marketingServices = [
 
 export default function ServicesOverview() {
   return (
-    <section className="py-20 lg:py-32 bg-gray-50">
+    <section className="py-20 bg-gray-50">
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="text-center mb-16">
           <SectionSubheading text="What We Do" animated />
