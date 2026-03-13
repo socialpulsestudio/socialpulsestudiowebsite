@@ -42,7 +42,7 @@ export function AboutView() {
 
               {/* --- CUSTOM CLIP-PATH BUTTON --- */}
               <a href="/about" className="absolute top-0 right-0 z-10 group">
-                <div className="relative bg-[#1a1a1a] w-20 h-20 flex items-center justify-center transition-colors duration-300 group-hover:bg-indigo-600 rounded-xl">
+                <div className="relative bg-[#1a1a1a] w-20 h-20 flex items-center justify-center transition-colors duration-300 group-hover:bg-linear-to-r group-hover:from-[#3B82F6] group-hover:via-[#6366F1] group-hover:to-[#4F46E5] rounded-xl">
                   <ArrowUpRight className="w-8 h-8 text-white transition-transform duration-300 group-hover:rotate-45" />
                 </div>
               </a>
@@ -77,7 +77,7 @@ export function AboutView() {
                 That Stand Out in a Crowded World.
               </h2> */}
               <h2 className="font-montserrat text-3xl md:text-4xl lg:text-[40px] font-bold mt-4 text-gray-900 leading-tight tracking-tighter">
-                <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
+                <span className="bg-linear-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
                   {" "}
                   We Build{" "}
                 </span>{" "}
@@ -94,10 +94,10 @@ export function AboutView() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-3">
               {services.map((item, i) => (
                 <div key={i} className="flex items-center gap-2 group">
-                  <CheckCircle2 className="w-4 h-4 text-[#6164F0] flex-shrink-0 group-hover:scale-110 transition-transform" />
+                  <CheckCircle2 className="w-4 h-4 text-[#6366F1] flex-shrink-0 group-hover:scale-110 transition-transform" />
 
                   {/* CHANGED: Smaller text size for list */}
-                  <span className="font-inter text-gray-700 text-base font-bold tracking-tight leading-snug group-hover:text-[#6164F0] transition-colors">
+                  <span className="font-inter text-gray-700 text-base font-bold tracking-tight leading-snug group-hover:bg-linear-to-r group-hover:from-[#3B82F6] group-hover:via-[#6366F1] group-hover:to-[#4F46E5] group-hover:bg-clip-text group-hover:text-transparent transition-all">
                     {item}
                   </span>
                 </div>

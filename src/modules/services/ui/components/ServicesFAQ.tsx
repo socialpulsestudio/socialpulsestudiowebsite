@@ -63,7 +63,7 @@ export default function ServicesFAQ() {
                   {faq.question}
                 </span>
                 <span
-                  className={`p-2 rounded-full ${openIndex === idx ? "bg-indigo-100 text-indigo-600" : "bg-gray-100 text-gray-500"} transition-colors`}
+                  className={`p-2 rounded-full ${openIndex === idx ? "bg-linear-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white" : "bg-gray-100 text-gray-500"} transition-colors`}
                 >
                   {openIndex === idx ? <Minus size={20} /> : <Plus size={20} />}
                 </span>

@@ -14,7 +14,7 @@ export function SectionSubheading({
   className = "",
 }: SectionSubheadingProps) {
   const baseClasses =
-    "font-inter text-indigo-600 font-bold tracking-widest text-xs uppercase";
+    "font-inter bg-linear-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent font-bold tracking-widest text-xs uppercase";
 
   if (animated) {
     return (
