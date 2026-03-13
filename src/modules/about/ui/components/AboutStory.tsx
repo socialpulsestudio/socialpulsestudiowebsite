@@ -29,28 +29,7 @@ export default function AboutStory() {
               scalable technology and drive measurable business growth.
             </p>
 
-            <div className="pt-6">
-              <div className="flex items-center gap-4">
-                <div className="bg-linear-to-br from-[#3B82F6]/10 via-[#6366F1]/10 to-[#4F46E5]/10 p-4 rounded-xl border border-[#6366F1]/20">
-                  <h3 className="font-bold text-[#4F46E5] text-xl font-montserrat">
-                    Mission
-                  </h3>
-                  <p className="text-gray-600 text-sm mt-1 font-inter">
-                    To empower businesses with cutting-edge technology and
-                    data-driven marketing.
-                  </p>
-                </div>
-                <div className="bg-linear-to-br from-[#3B82F6]/10 via-[#6366F1]/10 to-[#4F46E5]/10 p-4 rounded-xl border border-[#6366F1]/20">
-                  <h3 className="font-bold text-[#4F46E5] text-xl font-montserrat">
-                    Vision
-                  </h3>
-                  <p className="text-gray-600 text-sm mt-1 font-inter">
-                    To be the global leader in digital innovation and brand
-                    growth.
-                  </p>
-                </div>
-              </div>
-            </div>
+
           </div>
 
           {/* Image Side */}

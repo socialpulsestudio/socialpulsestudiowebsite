@@ -2,6 +2,7 @@ import React from "react";
 import AboutHero from "../components/AboutHero";
 import AboutStats from "../components/AboutStats";
 import AboutStory from "../components/AboutStory";
+import MissionVision from "../components/MissionVision";
 import ServicesOverview from "../components/ServicesOverview";
 import OurProcess from "../components/OurProcess";
 import AboutTestimonials from "../components/AboutTestimonials";
@@ -32,6 +33,7 @@ const AboutPageView = () => {
         <AboutHero />
         <AboutStats />
         <AboutStory />
+        <MissionVision />
         <ServicesOverview />
         <OurProcess />
         <AboutTestimonials />
