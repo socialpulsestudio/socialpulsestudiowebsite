@@ -4,7 +4,13 @@ import { SectionSubheading } from "@/components/ui/SectionSubheading";
 
 export default function AboutStory() {
   return (
-    <section className="py-20  bg-white overflow-hidden">
+    <section className="py-20  bg-white overflow-hidden"
+     style={{
+        // Using an off-black with 10% opacity for the dots to keep it subtle
+        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundSize: "30px 30px",
+      }}
+    >
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Content Side */}

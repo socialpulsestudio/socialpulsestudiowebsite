@@ -9,7 +9,8 @@ export default function MissionVision() {
   const visionText = "To be recognized globally as a trusted partner for agencies and brands, known for turning challenges into growth opportunities. We aim to help our clients achieve long-term success in an ever-changing digital world — without the high costs and complexity that hold many businesses back.";
 
   return (
-    <section className="py-20 bg-[#F8FAFF]">
+    <section className="py-20 bg-[#F8FAFF] bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: "url('/image/logo-bg.png')" }}>
       <div className="container mx-auto px-4 max-w-7xl text-center">
         <h2 className="font-montserrat text-4xl md:text-5xl font-bold text-[#0F172A] mb-16">
           Our Mission & Vision
