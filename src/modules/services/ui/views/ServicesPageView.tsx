@@ -7,6 +7,8 @@ import ServiceProcess from "../components/ServiceProcess";
 import ServicesFAQ from "../components/ServicesFAQ";
 import ServicesCTA from "../components/ServicesCTA";
 
+import FeaturesAndBenefits from "../components/FeaturesAndBenefits";
+
 const ServicesPageView = () => {
   return (
     <div className="relative w-full min-h-screen">
@@ -22,6 +24,7 @@ const ServicesPageView = () => {
       <div className="relative z-10 w-full bg-white/90">
         <ServicesHero />
         <WhyChooseUs />
+        <FeaturesAndBenefits />
         <ServicesDetailed />
         {/* <ServiceProcess /> */}
         <ServicesFAQ />
