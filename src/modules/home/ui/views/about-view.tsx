@@ -24,7 +24,7 @@ export function AboutView() {
   const rotate = useTransform(scrollYProgress, [0, 1], [0, 360]);
 
   return (
-    <section ref={containerRef} className="md:py-20 bg-white overflow-hidden">
+    <section ref={containerRef} className="md:pb-20 bg-white overflow-hidden">
       <div className="container max-w-7xl mx-auto px-4">
         {/* CHANGED: Grid cols adjusted to give image more space (1.3fr vs 1fr) */}
         <div className="grid lg:grid-cols-[1.3fr_1fr] gap-12 lg:gap-20 items-center">
@@ -79,16 +79,15 @@ export function AboutView() {
               <h2 className="font-montserrat text-3xl md:text-4xl lg:text-[40px] font-bold mt-4 text-gray-900 leading-tight tracking-tighter">
                 <span className="bg-linear-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
                   {" "}
-                  We Build{" "}
+                  One Partner{" "}
                 </span>{" "}
-                Digital Experiences & Business Growth.
+                For Your Entire Digital Growth Stack
               </h2>
 
               {/* CHANGED: Slightly smaller body text, tighter leading */}
               <p className="font-inter text-gray-600 text-base leading-snug tracking-tight">
-                A full-service digital transformation company delivering
-                software engineering, product development, and performance
-                marketing under one strategic ecosystem.
+                Social Pulse Studios is a full-service digital transformation studio combining software engineering, product development, and performance marketing under one strategic roof. Whether you are a Series A startup, an enterprise modernising its tech stack, or an established brand that wants to dominate search and social . 
+                <span className="bg-linear-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent" > we have the team, the track record, and the process. Serving clients across India, the US, the UK, the UAE, Australia, and beyond.</span>
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-3">

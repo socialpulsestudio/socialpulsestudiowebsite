@@ -16,12 +16,12 @@ const TestimonialView = ({ testimonials }: TestimonialViewProps) => {
       style={{ backgroundImage: "url('/image/logo-bg.png')" }}
     >
       <div className="w-full flex justify-center gap-2 flex-col items-center">
-        <SectionHeader icon={Star} title="Testinomials" />
+        <SectionHeader icon={Star} title="CLIENT STORIES" />
 
         <SectionTitle
           className="flex items-center justify-center flex-col "
-          title="What Our Clients Are Saying"
-          description="Discover how our design solutions have transformed businesses and brought visions to life through our clients' experiences."
+          title="Don't Take Our Word for It"
+          description="120+ clients. 95% retention. Here is what a few of them have to say."
         />
       </div>
 

@@ -20,34 +20,37 @@ const dummyLogos = {
 
 const companyList1 = [
   { name: "Utsav", logo: dummyLogos.utsav },
-  { name: "Udhyam", logo: dummyLogos.udhyam },
-  { name: "Learnmate", logo: dummyLogos.learnmate },
+    { name: "Physics Wallah", logo: dummyLogos.physicswallah },
+ 
+ 
   { name: "Jnanagni", logo: dummyLogos.jnanagni },
+   { name: "Margdarshan", logo: dummyLogos.margdarshan },
 ];
 
 const companyList2 = [
   { name: "Acmegrade", logo: dummyLogos.acmegrade },
-  { name: "Physics Wallah", logo: dummyLogos.physicswallah },
-  { name: "Margdarshan", logo: dummyLogos.margdarshan },
+   { name: "Udhyam", logo: dummyLogos.udhyam },
+  { name: "Learnmate", logo: dummyLogos.learnmate },
+
   { name: "Gate Plus", logo: dummyLogos.gateplus },
 ];
 
 const CompanyItem = ({ name, logo }: { name: string; logo: string }) => {
   return (
-    <div className="flex items-center gap-4 mr-16 md:mr-24 group cursor-pointer">
-      <div className="relative w-12 h-12 md:w-16 md:h-16 flex items-center justify-center grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
-        <img src={logo} alt={name} className="w-full h-full object-contain" />
+    <div className="flex items-center gap-4 mr-16 md:mr-24 group ">
+      <div className="relative w-20 h-12 md:w-40 md:h-16 flex items-center justify-center  opacity-100   transition-all duration-300  ">
+        <img src={logo} alt={name} className="w-full h-full  object-contain" />
       </div>
-      <span className="text-xl md:text-3xl font-bold text-neutral-500 group-hover:text-black transition-colors duration-300">
+      {/* <span className="text-xl md:text-3xl font-bold text-neutral-500 group-hover:text-black transition-colors duration-300">
         {name}
-      </span>
+      </span> */}
     </div>
   );
 };
 
 const Companies = () => {
   return (
-    <div className="mt-24 md:mt-32 w-full overflow-hidden">
+    <div className="my-10 md:my-15 w-full overflow-hidden">
       <ScrollVelocity
         velocity={30}
         numCopies={4} // Adjust based on how many items you have to ensure no gaps

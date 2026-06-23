@@ -48,54 +48,45 @@ const IgniteBrandSection = () => {
         </div>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
-          {services.map((service) => (
-            <Link
-              key={service.id}
-              href={service.href}
-              className="group relative p-8 rounded-xl border border-gray-100 bg-white text-gray-900 transition-all duration-500 ease-out shadow-sm hover:-translate-y-3 flex flex-col min-h-[320px] overflow-hidden hover:text-white"
-            >
-              <div className="w-full h-full absolute inset-0 z-0 opacity-100 group-hover:opacity-0 transition-opacity duration-500 flex items-center justify-center">
-                {service.icon && iconMap[service.icon] ? (
-                  (() => {
-                    const DynamicIcon = iconMap[service.icon];
-                    return <DynamicIcon className="w-45 h-45 text-black/10" />;
-                  })()
-                ) : (
-                  <ArrowUpRight className="w-45 h-45 text-black/10" />
-                )}
-              </div>
+ <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
+   {services.map((service) => (
+  <Link
+    key={service.id}
+    href={service.href}
+    className="group relative rounded-2xl border border-gray-100 bg-white overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-100 flex flex-col"
+  >
+    {/* Image Top */}
+    <div className="relative h-48 w-full overflow-hidden bg-gray-50">
+      <div
+        className="absolute inset-0 transition-transform duration-500 group-hover:scale-105"
+        style={{
+          backgroundImage: `url(${service.image})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      />
+      {/* Light overlay */}
+      <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-all duration-300" />
 
-              {/* Image Background Overlay */}
-              <div
-                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10"
-                style={{
-                  backgroundImage: `url(${service.image})`,
-                  backgroundSize: "cover",
-                  backgroundPosition: "center",
-                }}
-              />
-              {/* Dark Overlay on bottom only */}
-              <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
+      {/* Arrow button top right */}
+      <div className="absolute top-4 right-4">
+        <div className="p-2 rounded-lg bg-gradient-to-r from-blue-500 via-indigo-500 to-blue-700">
+          <ArrowUpRight className="w-4 h-4 text-white" />
+        </div>
+      </div>
+    </div>
 
-              {/* Arrow Button */}
-              <div className="flex justify-end mb-auto relative z-10">
-                <div className="p-3 rounded-lg bg-gradient-to-r from-blue-500 via-indigo-500 to-blue-700 transition-all duration-300">
-                  <ArrowUpRight className="w-5 h-5 text-white" />
-                </div>
-              </div>
-
-              {/* Content */}
-              <div className="mt-8 relative z-10">
-                <h3 className="text-xl font-bold font-montserrat mb-3 leading-tight transition-colors duration-300">
-                  {service.title}
-                </h3>
-                <p className="font-inter text-sm leading-relaxed text-gray-600 transition-colors duration-300 group-hover:text-white/90">
-                  {service.description}
-                </p>
-              </div>
-            </Link>
-          ))}
+    {/* Content Bottom */}
+    <div className="p-6 flex flex-col gap-2 flex-1">
+      <h3 className="text-base font-bold font-montserrat text-gray-900 leading-tight">
+        {service.title}
+      </h3>
+      <p className="text-sm text-gray-500 font-inter leading-relaxed">
+        {service.description}
+      </p>
+    </div>
+  </Link>
+))}
         </div>
       </div>
     </section>

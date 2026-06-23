@@ -120,7 +120,7 @@ const Navbar = () => {
                   isScrolled ? "text-[18px]" : "text-[18px]"
                 }`}
               >
-                Offerings <ChevronDown size={16} className={`transition-transform duration-200 ${isOfferingsOpen ? "rotate-180" : ""}`} />
+                 Services <ChevronDown size={16} className={`transition-transform duration-200 ${isOfferingsOpen ? "rotate-180" : ""}`} />
               </button>
 
               <AnimatePresence>
@@ -191,7 +191,7 @@ const Navbar = () => {
                 isScrolled ? "text-[18px]" : "text-[18px]"
               }`}
             >
-              Services
+               Case Studies
             </Link>
             <Link
               href="/contact"
@@ -233,7 +233,7 @@ const Navbar = () => {
                   onClick={() => setMobileOfferingsOpen(!mobileOfferingsOpen)}
                   className="w-full flex justify-between items-center py-4 text-xl font-semibold text-left text-neutral-800"
                 >
-                  Offerings
+                   Services
                   <ChevronDown size={20} className={`transition-transform duration-300 ${mobileOfferingsOpen ? "rotate-180" : ""}`} />
                 </button>
 
@@ -292,7 +292,7 @@ const Navbar = () => {
                 </AnimatePresence>
               </div>
 
-              <Link href="/services" className="text-xl font-semibold py-4 border-b border-neutral-100">Services</Link>
+              <Link href="/services" className="text-xl font-semibold py-4 border-b border-neutral-100"> Case Studies</Link>
               <Link href="/contact" className="text-xl font-semibold py-4 border-b border-neutral-100">Contact</Link>
             </div>
 

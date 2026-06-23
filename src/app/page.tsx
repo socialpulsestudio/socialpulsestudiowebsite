@@ -13,23 +13,27 @@ import TestimonialView from "@/modules/home/ui/views/testimonial-view";
 import WhyChooseView from "@/modules/home/ui/views/why-choose-view";
 import WhyChooseV2View from "@/modules/home/ui/views/why-choose-v2-view";
 import OurProcess from "@/modules/about/ui/components/OurProcess";
+import Companies from "@/modules/home/ui/components/companies";
+
 
 export default function Home() {
   return (
     <div className="w-full min-h-screen">
       <HomeView />
       <AboutView />
-      <LogosView />
+      {/* <LogosView />. remove by ritesh */} 
       <OurProcess/>
       <DiscoverView />
       <ServiceView />
       <ProjectView />
       {/* <WhyChooseView /> */}
       <WhyChooseV2View />
-      <CTAStats />  
-      <IgniteBrandView />
-      <OurValueView />  
       <TestimonialView />
+      {/* <CTAStats />   remove by ritesh */}
+      <IgniteBrandView />
+      {/* <OurValueView />  remove by ritesh */}
+       {/* Client Logos */}
+        <Companies />
       <FAQView />
     </div>
   );

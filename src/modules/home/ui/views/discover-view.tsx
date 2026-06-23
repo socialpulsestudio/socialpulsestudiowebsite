@@ -33,19 +33,20 @@ export function DiscoverView() {
             {" "}
             {/* Reduced vertical spacing */}
             <div className="space-y-4">
-              <SectionSubheading text="Discover service" />
+              <SectionSubheading text="OUR SERVICES" />
 
               <h2 className="font-montserrat text-3xl md:text-4xl lg:text-[40px] font-bold mt-4 text-gray-900 leading-tight tracking-tighter">
-                Your Journey to Brand Excellence{" "}
+                Everything Your Business Needs to Compete and Win Online
+Two divisions.{" "}
                 <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] bg-clip-text text-transparent">
-                  Starts Here.
+                   One team. Infinite possibilities.
                 </span>{" "}
               </h2>
 
               {/* CHANGED: Slightly smaller body text, tighter leading */}
               <p className="font-inter text-gray-600 text-base leading-snug tracking-tight">
-                We partner with startups, enterprises, and growing brands to
-                build scalable technology and drive measurable business growth.
+            Whether you need cutting-edge software or market-dominating marketing — we deliver both
+with the same rigour and strategic depth.
               </p>
             </div>
             {/* Action Buttons */}
@@ -54,7 +55,7 @@ export function DiscoverView() {
                 href="/services"
                 className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white font-montserrat font-semibold rounded-full hover:shadow-lg transition-all duration-300 hover:scale-105"
               >
-                Discover more
+                Learn More
               </a>
               <div className="relative">
                 {/* Pulse rings */}

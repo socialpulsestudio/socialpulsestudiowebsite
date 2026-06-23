@@ -1,187 +1,216 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React from "react";
+import { motion } from "framer-motion";
 import { SectionSubheading } from "@/components/ui/SectionSubheading";
-import { Lightbulb, Code, Rocket, BarChart2, Briefcase } from "lucide-react";
+import { Lightbulb, Code, Rocket, BarChart2, Palette, LucideIcon } from "lucide-react";
 
 const steps = [
   {
-    icon: <Lightbulb className="w-8 h-8" />,
-    title: "Discovery & Research",
-    description: "Understanding business goals, users, and opportunities.",
-    color:
-      "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white",
+    icon: Lightbulb,
+    title: "Discovery & Deep Research",
+    description: "Audit your business, market, competitors, and existing tech.",
+    iconBg: "bg-gray-900",
+    iconBorder: "border-gray-700",
+    iconColor: "text-white",
+    iconHoverBg: "group-hover:bg-black",
+    numColor: "text-black",
+    numBg: "bg-gray-800",
+    numBorder: "border-gray-600",
   },
   {
-    icon: <BarChart2 className="w-8 h-8" />,
-    title: "Strategy & Planning",
-    description: "Creating structured digital roadmaps and KPI alignment.",
-    color:
-      "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white",
+    icon: BarChart2,
+    title: "Strategy & Roadmap",
+    description: "Prioritised digital roadmap with KPIs, milestones, and ROI projection.",
+    iconBg: "bg-gray-900",
+    iconBorder: "border-gray-700",
+    iconColor: "text-white",
+    iconHoverBg: "group-hover:bg-black",
+    numColor: "text-black",
+    numBg: "bg-gray-800",
+    numBorder: "border-gray-600",
   },
   {
-    icon: <Briefcase className="w-8 h-8" />,
+    icon: Palette,
     title: "Design & Experience",
-    description: "High-conversion UI/UX and brand-focused visuals.",
-    color:
-      "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white",
+    description: "High-conversion UI/UX, brand identity, and creative assets.",
+    iconBg: "bg-gray-900",
+    iconBorder: "border-gray-700",
+    iconColor: "text-white",
+    iconHoverBg: "group-hover:bg-black",
+    numColor: "text-black",
+    numBg: "bg-gray-800",
+    numBorder: "border-gray-600",
   },
   {
-    icon: <Code className="w-8 h-8" />,
-    title: "Development & Engineering",
+    icon: Code,
+    title: "Engineering & Development",
     description: "Secure, scalable, enterprise-grade engineering.",
-    color:
-      "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white",
+    iconBg: "bg-gray-900",
+    iconBorder: "border-gray-700",
+    iconColor: "text-white",
+    iconHoverBg: "group-hover:bg-black",
+    numColor: "text-black",
+    numBg: "bg-gray-800",
+    numBorder: "border-gray-600",
   },
   {
-    icon: <Rocket className="w-8 h-8" />,
-    title: "Launch & Growth",
-    description:
-      "Performance marketing, analytics, and continuous optimization.",
-    color:
-      "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] text-white",
+    icon: Rocket,
+    title: "Launch, Growth & Optimisation",
+    description: "Performance marketing, A/B testing, and continuous optimisation.",
+    iconBg: "bg-gray-900",
+    iconBorder: "border-gray-700",
+    iconColor: "text-white",
+    iconHoverBg: "group-hover:bg-black",
+    numColor: "text-black",
+    numBg: "bg-gray-800",
+    numBorder: "border-gray-600",
   },
 ];
 
+const ArrowConnector = ({ delay }: { delay: number }) => (
+  <>
+    <style>{`
+      @keyframes flowRight {
+        0% { left: -100%; opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { left: 100%; opacity: 0; }
+      }
+      @keyframes flowDown {
+        0% { top: -100%; opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { top: 100%; opacity: 0; }
+      }
+      @keyframes arrowPulseH {
+        0%, 30% { border-left-color: #e5e7eb; }
+        55%, 75% { border-left-color: #4F46E5; }
+        100% { border-left-color: #e5e7eb; }
+      }
+      @keyframes arrowPulseV {
+        0%, 30% { border-top-color: #e5e7eb; }
+        55%, 75% { border-top-color: #4F46E5; }
+        100% { border-top-color: #e5e7eb; }
+      }
+    `}</style>
+
+    {/* Desktop: horizontal arrow */}
+    <div className="hidden md:flex items-center justify-center">
+      <div className="flex items-center w-8">
+        <div className="relative h-0.5 flex-1 bg-gray-200 overflow-hidden rounded-sm">
+          <div
+            className="absolute top-0 left-0 w-full h-full"
+            style={{
+              background: "linear-gradient(90deg, transparent, #818CF8, #4F46E5)",
+              animation: `flowRight 2s ease-in-out infinite`,
+              animationDelay: `${delay}s`,
+            }}
+          />
+        </div>
+        <div
+          className="w-0 h-0 flex-shrink-0"
+          style={{
+            borderTop: "5px solid transparent",
+            borderBottom: "5px solid transparent",
+            borderLeft: "7px solid #e5e7eb",
+            animation: `arrowPulseH 2s ease-in-out infinite`,
+            animationDelay: `${delay}s`,
+          }}
+        />
+      </div>
+    </div>
+
+    {/* Mobile: vertical arrow */}
+    <div className="flex md:hidden items-center justify-center h-8">
+      <div className="flex flex-col items-center h-8">
+        <div className="relative w-0.5 flex-1 bg-gray-200 overflow-hidden rounded-sm">
+          <div
+            className="absolute left-0 top-0 w-full h-full"
+            style={{
+              background: "linear-gradient(180deg, transparent, #818CF8, #4F46E5)",
+              animation: `flowDown 2s ease-in-out infinite`,
+              animationDelay: `${delay}s`,
+            }}
+          />
+        </div>
+        <div
+          className="w-0 h-0 flex-shrink-0"
+          style={{
+            borderLeft: "5px solid transparent",
+            borderRight: "5px solid transparent",
+            borderTop: "7px solid #e5e7eb",
+            animation: `arrowPulseV 2s ease-in-out infinite`,
+            animationDelay: `${delay}s`,
+          }}
+        />
+      </div>
+    </div>
+  </>
+);
+
 export default function OurProcess() {
-  const [activePhase, setActivePhase] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setActivePhase((prev) => (prev + 1) % 10);
-    }, 1000);
-    return () => clearInterval(interval);
-  }, []);
-
   return (
     <section
       className="py-10"
       style={{
-        backgroundImage: `radial-gradient(rgba(0, 0, 0, 0.1) 1.5px, transparent 1px)`,
+        backgroundImage: `radial-gradient(rgba(0,0,0,0.1) 1.5px, transparent 1px)`,
         backgroundSize: "30px 30px",
       }}
     >
       <div className="container mx-auto px-4 max-w-7xl">
+        {/* Header */}
         <div className="text-center mb-16">
           <SectionSubheading text="How We Work" animated />
           <h2 className="font-montserrat text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">
-            Our Proven Process
+            A Process Built for Results, Not Just Deliverables
           </h2>
           <p className="font-inter text-gray-600 mt-4 max-w-2xl mx-auto text-lg leading-relaxed">
-            A structured approach to ensure success at every stage.
+            Every engagement follows our proven 5-stage framework — designed to ship outcomes that move business metrics.
           </p>
         </div>
 
-        <div className="relative">
-          {/* Connecting Line (Desktop) */}
-          <div className="hidden lg:flex absolute top-[60px] left-[10%] right-[10%] h-1 z-0">
-            {[0, 1, 2, 3].map((lineIdx) => {
-              const isFilled = activePhase >= lineIdx * 2 + 1;
-              return (
-                <div key={lineIdx} className="relative flex-1 h-full bg-gray-100">
-                  <div
-                    className="absolute top-0 left-0 h-full bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] shadow-[0_0_10px_rgba(79,70,229,0.5)]"
-                    style={{
-                      width: isFilled ? "100%" : "0%",
-                      transition:
-                        activePhase === 0 ? "none" : "width 1000ms linear",
-                    }}
-                  />
-                </div>
-              );
-            })}
-          </div>
-
-          <style dangerouslySetInnerHTML={{ __html: `
-            @keyframes cardShine {
-              0% { left: -100%; top: 0; }
-              50%, 100% { left: 200%; top: 0; }
-            }
-
-            .step-card:hover, .step-card.active-glow {
-              animation: borderGlowPulse 2s infinite;
-            }
-
-            @keyframes borderGlowPulse {
-              0%, 100% {
-                box-shadow: 0 0 15px rgba(59,130,246,0.6);
-                border-color: rgba(59,130,246,0.8);
-              }
-              50% {
-                box-shadow: 0 0 30px rgba(79,70,229,0.8);
-                border-color: rgba(79,70,229,1);
-              }
-            }
-
-            .shine-layer {
-              position: absolute;
-              top: 0;
-              left: -100%;
-              width: 50%;
-              height: 100%;
-              background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
-              transform: skewX(-20deg);
-              pointer-events: none;
-              z-index: 5;
-            }
-
-            .step-card:hover .shine-layer,
-            .step-card.active-glow .shine-layer {
-              animation: cardShine 2s infinite;
-            }
-          `}} />
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 relative z-10">
-            {steps.map((step, idx) => {
-              const isActive = activePhase === idx * 2;
-
-              return (
-                <div key={idx} className="group relative h-full">
-                  <div
-                    className={`step-card relative bg-white p-6 rounded-2xl border transition-all duration-300 text-center h-full overflow-hidden flex flex-col justify-start ${
-                      isActive
-                        ? "active-glow border-[#3B82F6] scale-[1.02] z-10"
-                        : "border-gray-100 hover:scale-[1.02] hover:z-10"
-                    }`}
-                  >
-                    <div className="shine-layer" />
-
-                    <div
-                      className={`relative z-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 ${step.color} transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_0_20px_rgba(79,70,229,0.7)] ${
-                        isActive
-                          ? "scale-110 shadow-[0_0_20px_rgba(79,70,229,0.7)]"
-                          : ""
-                      }`}
-                    >
-                      {step.icon}
-                    </div>
-
-                    <h3 className="relative z-10 font-montserrat font-bold text-gray-900 text-lg mb-3">
-                      {step.title}
-                    </h3>
-
-                    <p className="relative z-10 font-inter text-gray-600 text-sm leading-relaxed">
-                      {step.description}
-                    </p>
+        {/* Steps Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_32px_1fr_32px_1fr_32px_1fr_32px_1fr] items-stretch gap-0">
+          {steps.map((step, idx) => {
+            const Icon: LucideIcon = step.icon;
+            return (
+              <React.Fragment key={idx}>
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: idx * 0.1, duration: 0.5 }}
+                  className="group bg-white border-2 border-gray-100 rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-gray-200"
+                >
+                  {/* Icon */}
+                  <div className={`relative w-16 h-16 rounded-2xl ${step.iconBg} border-2 ${step.iconBorder} flex items-center justify-center mb-4 flex-shrink-0 transition-all duration-200 ${step.iconHoverBg} group-hover:border-transparent`}>
+                    <Icon className={`w-8 h-8 ${step.iconColor} transition-colors duration-200 group-hover:text-white`} />
+                    <span className={`absolute -top-2 -right-2 w-6 h-6 rounded-full bg-white border-2 ${step.numBorder} text-[10px] font-bold ${step.numColor} flex items-center justify-center shadow-sm`}>
+                      {String(idx + 1).padStart(2, "0")}
+                    </span>
                   </div>
 
-                  {/* Step Number Badge */}
-                  <div
-                    className={`absolute -top-3 -right-3 w-8 h-8 text-white rounded-full flex items-center justify-center text-xs font-bold font-mono border-4 border-white z-20 transition-all duration-300 group-hover:bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] group-hover:shadow-[0_0_10px_rgba(79,70,229,0.8)] ${
-                      isActive
-                        ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#4F46E5] shadow-[0_0_10px_rgba(79,70,229,0.8)]"
-                        : "bg-gray-900"
-                    }`}
-                  >
-                    {idx + 1}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+                  {/* Title */}
+                 <p className="text-base font-extrabold text-gray-900 leading-snug mb-2 flex-shrink-0">
+                    {step.title}
+                  </p>
+
+                  {/* Description */}
+                <p className="text-sm font-medium text-gray-500 leading-relaxed flex-1">
+                    {step.description}
+                  </p>
+                </motion.div>
+
+                {/* Arrow */}
+                {idx < steps.length - 1 && (
+                  <ArrowConnector delay={idx * 0.3} />
+                )}
+              </React.Fragment>
+            );
+          })}
         </div>
       </div>
     </section>
   );
 }
-

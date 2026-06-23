@@ -20,7 +20,7 @@ const ServiceView = () => {
         <SectionHeader icon={Star} title="Services" />
 
         <SectionTitle
-          className="flex items-center justify-center flex-col "
+          className="flex font-montserrat items-center justify-center flex-col "
           title="One Stop Design Solution"
           description="From web design to branding, our expert team delivers creative solutions that elevate your brand and captivate your audience."
         />
